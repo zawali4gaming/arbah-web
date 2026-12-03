@@ -25,6 +25,24 @@
     <meta property="og:url" content="https://arbah-group.com/">
     <meta property="og:locale" content="ar_AR">
     <link rel="canonical" href="https://arbah-group.com/">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ARBAH GROUP",
+      "url": "https://arbah-group.com/",
+      "logo": "https://arbah-group.com/icon.png",
+      "sameAs": [
+        "https://web.facebook.com/arbah.group"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+213773696285",
+        "email": "arbahcom.here@gmail.com",
+        "contactType": "customer support"
+      }
+    }
+    </script>
     <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -296,7 +314,7 @@
                 </div>
                 <button id="motionToggle" type="button" class="theme-toggle" style="display:none" aria-label="Enable animations" title="Enable animations" data-i18n-aria="motion_aria"><i class="fa-solid fa-bolt"></i></button>
                 <button id="themeToggle" type="button" class="theme-toggle" aria-label="Toggle theme" data-i18n-aria="theme_aria"><i class="fa-solid fa-sun"></i></button>
-                <button onclick="openActivationModal()" class="btn-gold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5">
+                <button type="button" onclick="openActivationModal()" class="btn-gold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5">
                     <i class="fa-solid fa-key"></i>
                     <span data-i18n="nav_activation">طلب التفعيل</span>
                 </button>
@@ -320,7 +338,7 @@
                 <span data-i18n="hero_new">جديد</span>
             </span>
             <i class="fa-solid fa-wand-magic-sparkles text-amber-400"></i>
-            <span data-i18n="hero_badge">الإصدار 5.0.0 متوفر الآن</span>
+            <span data-i18n="hero_badge">الإصدار 5.0.5 متوفر الآن</span>
         </div>
 
         <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black leading-[1.3]">
@@ -332,7 +350,7 @@
         <p class="text-slate-300 max-w-xl mx-auto lg:mx-0 text-xs sm:text-sm leading-relaxed" data-i18n="hero_desc">تستطيع متابعة تجارتك من أي مكان، ومعرفة أرباحك تلقائياً، وتتبّع ديون الزبائن والموردين. صُمم للتجار وأصحاب المحلات، مع فيديوهات وصور تشرح الاستعمال.</p>
 
         <div class="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start items-center gap-3 pt-2">
-            <button onclick="openActivationModal()" class="w-full sm:w-auto px-6 py-3 btn-gold rounded-2xl transition text-sm flex items-center justify-center gap-2.5">
+            <button type="button" onclick="openActivationModal()" class="w-full sm:w-auto px-6 py-3 btn-gold rounded-2xl transition text-sm flex items-center justify-center gap-2.5">
                 <i class="fa-solid fa-headset text-lg"></i>
                 <span data-i18n="btn_contact_team">تواصل مع فريقنا التقني</span>
             </button>
@@ -522,7 +540,7 @@
                             <span id="cartProfit" class="text-emerald-400">700 د.ج</span>
                         </div>
                     </div>
-                    <button onclick="triggerCheckout(this)" class="w-full btn-gold py-3 rounded-xl text-xs transition" data-i18n="cart_checkout">إتمام وطباعة الفاتورة صامتاً ↗</button>
+                    <button type="button" onclick="triggerCheckout(this)" class="w-full btn-gold py-3 rounded-xl text-xs transition" data-i18n="cart_checkout">إتمام وطباعة الفاتورة صامتاً ↗</button>
                 </div>
             </div>
         </div>
@@ -551,7 +569,7 @@
             </div>
         </div>
         <div class="text-center mt-10">
-            <button onclick="openActivationModal()" class="px-8 py-3.5 btn-gold rounded-2xl transition text-sm inline-flex items-center gap-2.5">
+            <button type="button" onclick="openActivationModal()" class="px-8 py-3.5 btn-gold rounded-2xl transition text-sm inline-flex items-center gap-2.5">
                 <i class="fa-solid fa-gift"></i><span data-i18n="btn_free_version">جرّب مجاناً قبل أن تشتري</span>
             </button>
         </div>
@@ -654,7 +672,7 @@
     <!-- Activation modal -->
     <div id="activationModal" role="dialog" aria-modal="true" aria-labelledby="actTitle" onclick="if(event.target===this)closeActivationModal()" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4 z-50">
         <div class="custom-panel border border-amber-400/40 rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl relative max-h-full overflow-y-auto">
-            <button onclick="closeActivationModal()" class="absolute top-4 end-4 text-slate-400 hover:text-amber-400 transition" aria-label="close"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <button type="button" onclick="closeActivationModal()" class="absolute top-4 end-4 text-slate-400 hover:text-amber-400 transition" aria-label="close"><i class="fa-solid fa-xmark text-lg"></i></button>
             <div class="text-center space-y-1">
                 <div class="w-16 h-16 rounded-full overflow-hidden mx-auto shadow-lg shadow-amber-500/25 border-2 border-amber-400 mb-2"><img src="icon.png" alt="ARBAH GROUP Logo" class="w-full h-full object-cover"></div>
                 <h3 id="actTitle" class="text-xl font-black gold-text" data-i18n="modal_title">إرسال طلب تفعيل التطبيق</h3>
@@ -693,7 +711,7 @@
             <div class="w-14 h-14 bg-emerald-500/20 text-emerald-400 rounded-2xl flex items-center justify-center mx-auto text-2xl border border-emerald-500/30"><i class="fa-solid fa-circle-check"></i></div>
             <h3 id="successTitle" class="text-lg font-bold" data-i18n="success_title">شكرا لك</h3>
             <p class="text-xs text-slate-300 leading-relaxed" data-i18n="success_desc">فتحنا لك واتساب برسالة جاهزة. اضغط «إرسال» هناك لإتمام طلبك، وسيرد عليك فريقنا التقني في أقرب وقت.</p>
-            <button onclick="closeSuccessModal()" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl transition text-xs shadow-lg shadow-emerald-600/30" data-i18n="success_btn">حسناً</button>
+            <button type="button" onclick="closeSuccessModal()" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl transition text-xs shadow-lg shadow-emerald-600/30" data-i18n="success_btn">حسناً</button>
         </div>
     </div>
 
@@ -762,7 +780,7 @@
                 hero_desc: "تستطيع متابعة تجارتك من أي مكان، ومعرفة أرباحك تلقائياً، وتتبّع ديون الزبائن والموردين. صُمم للتجار وأصحاب المحلات، مع فيديوهات وصور تشرح الاستعمال.",
                 chip_1: "تجربة مجانية", chip_2: "دعم عبر واتساب", chip_3: "فيديوهات وصور لشرح الاستعمال",
                 btn_products: "حمّل النسخة التجريبية وجرّب مجاناً",
-            btn_contact_team: "تواصل مع فريقنا التقني",
+                btn_contact_team: "تواصل مع فريقنا التقني",
                 trust_message: "صاحب مشروع يثق بتطبيقات شركة أرباح",
                 trust_aria: "انضم إلى أصحاب المشاريع الذين يثقون بنا",
                 biz_title: "مناسب لكل أنواع المحلات", biz_1: "الهواتف والإكسسوارات", biz_2: "تصليح وصيانة", biz_3: "المطاعم والمقاهي", biz_4: "الفنادق", biz_5: "الملابس", biz_6: "البقالة والمواد الغذائية", biz_7: "مواد البناء", biz_8: "وأي نشاط تجاري آخر",
@@ -830,7 +848,7 @@
                 hero_desc: "Suivez votre commerce de n'importe où, connaissez vos bénéfices automatiquement et suivez les dettes clients et fournisseurs. Conçu pour les commerçants, avec vidéos et images pour apprendre à l'utiliser.",
                 chip_1: "Essai gratuit", chip_2: "Support WhatsApp", chip_3: "Vidéos et images explicatives",
                 btn_products: "Téléchargez la version d'essai et testez gratuitement",
-            btn_contact_team: "Contactez notre équipe technique",
+                btn_contact_team: "Contactez notre équipe technique",
                 trust_message: "propriétaires de projets font confiance aux applications d'Arbah",
                 trust_aria: "Rejoignez les propriétaires de projets qui nous font confiance",
                 biz_title: "Adapté à tous les types d'activités", biz_1: "Téléphones et accessoires", biz_2: "Réparation et maintenance", biz_3: "Restaurants et cafés", biz_4: "Hôtels", biz_5: "Vêtements", biz_6: "Épicerie et alimentation", biz_7: "Matériaux de construction", biz_8: "et toute autre activité",
@@ -897,7 +915,7 @@
                 hero_desc: "Follow your business from anywhere, see your profits automatically, and track customer and supplier debts. Built for shop owners, with videos and images that show how to use it.",
                 chip_1: "Free trial", chip_2: "WhatsApp support", chip_3: "Usage videos and images",
                 btn_products: "Download the trial version and try it free",
-            btn_contact_team: "Contact our technical team",
+                btn_contact_team: "Contact our technical team",
                 trust_message: "business owners trust Arbah apps",
                 trust_aria: "Join the business owners who trust us",
                 biz_title: "Suitable for every kind of business", biz_1: "Phones & accessories", biz_2: "Repair & maintenance", biz_3: "Restaurants & cafés", biz_4: "Hotels", biz_5: "Clothing", biz_6: "Grocery & food", biz_7: "Building materials", biz_8: "and any other business",
