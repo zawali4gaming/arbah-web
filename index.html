@@ -10,8 +10,9 @@
     <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون</title>
-    <meta name="description" content="ARBAH GROUP: برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح.">
+    <title>ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون في الجزائر</title>
+    <meta name="description" content="ARBAH GROUP: برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف في الجزائر، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح والصلاحيات.">
+    <meta name="keywords" content="ARBAH GROUP, ARBAH POS, برنامج أرباح, تسيير التجارة في الجزائر, برنامج محاسبة ومخزون, نقاط بيع POS, بريدي موب, CCP">
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="apple-touch-icon" href="icon.png">
     <meta property="fb:app_id" content="966242223397117">
@@ -33,12 +34,16 @@
           "@type": "Organization",
           "@id": "https://arbah-group.com/#organization",
           "name": "ARBAH GROUP",
-          "alternateName": "شركة أرباح",
+          "alternateName": ["شركة أرباح", "برنامج أرباح", "ARBAH POS"],
           "url": "https://arbah-group.com/",
           "logo": "https://arbah-group.com/icon.png",
           "email": "arbahcom.here@gmail.com",
           "telephone": "+213773696285",
-          "areaServed": "DZ",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Algeria",
+            "identifier": "DZ"
+          },
           "sameAs": [
             "https://web.facebook.com/arbah.group"
           ],
@@ -46,16 +51,18 @@
             "@type": "ContactPoint",
             "telephone": "+213773696285",
             "email": "arbahcom.here@gmail.com",
-            "contactType": "customer support"
+            "contactType": "customer support",
+            "availableLanguage": ["ar", "fr", "en"]
           }
         },
         {
           "@type": "SoftwareApplication",
           "@id": "https://arbah-group.com/#software",
-          "name": "برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون",
+          "name": "برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (ARBAH POS)",
           "softwareVersion": "5.0.5",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Windows, Android",
+          "inLanguage": ["ar", "fr", "en"],
           "provider": {
             "@id": "https://arbah-group.com/#organization"
           },
@@ -64,9 +71,34 @@
             "priceCurrency": "DZD",
             "lowPrice": "3000",
             "highPrice": "12000",
-            "offerCount": "3"
+            "offerCount": "4",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "تطبيق الهاتف للبيع والتسيير",
+                "price": "3000",
+                "priceCurrency": "DZD"
+              },
+              {
+                "@type": "Offer",
+                "name": "تطبيق الحاسوب + تطبيق الهاتف (سنة واحدة)",
+                "price": "5000",
+                "priceCurrency": "DZD"
+              },
+              {
+                "@type": "Offer",
+                "name": "تطبيق الحاسوب مدى الحياة",
+                "price": "12000",
+                "priceCurrency": "DZD"
+              },
+              {
+                "@type": "Offer",
+                "name": "مجموعة حواسيب أو هواتف (حسب الطلب)",
+                "priceCurrency": "DZD"
+              }
+            ]
           },
-          "description": "برنامج محاسبة ومبيعات ومخزون للكمبيوتر والهاتف، يدعم طباعة الفواتير والباركود والطباعة الحرارية الصامتة ومتابعة الديون والأرباح وتأمين العمليات والصندوق."
+          "description": "برنامج محاسبة ومبيعات ومخزون وتسيير تجاري للكمبيوتر (Windows) والهاتف والتابلت (Android) في الجزائر، يدعم الطباعة الصامتة للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وسجل العمليات، وصلاحيات المستخدمين، وإغلاق الصندوق، والنسخ الاحتياطي، وربط الترخيص ببصمة العتاد."
         },
         {
           "@type": "FAQPage",
@@ -85,7 +117,7 @@
               "name": "على أي أجهزة يعمل البرنامج؟",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "على كمبيوتر Windows، وعلى الهاتف أو الطابلت بنظام أندرويد."
+                "text": "على كمبيوتر Windows، وعلى الهاتف أو الطابلت بنظام أندرويد، مع إمكانية متابعة التقارير والعمليات."
               }
             },
             {
@@ -93,7 +125,7 @@
               "name": "هل بياناتي آمنة؟ ومن يستطيع رؤيتها؟",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "صاحب المحل فقط يستطيع رؤية بياناته، والربط يكون بحساب واحد لكل متجر لحماية خصوصية معلوماتك."
+                "text": "صاحب المحل فقط يستطيع رؤية بياناته، والربط يكون بحساب واحد لكل متجر لحماية خصوصية معلوماتك، مع صلاحيات لكل مستخدم وسجل للعمليات."
               }
             },
             {
@@ -220,7 +252,6 @@
           html:not([data-motion="on"]) .reveal { opacity: 1; }
         }
 
-        /* ===== جديد: واتساب عائم، أسئلة شائعة ===== */
         #waFloat { position: fixed; inset-inline-end: 1rem; bottom: 1rem; z-index: 40; width: 3.6rem; height: 3.6rem; border-radius: 9999px; background: #22c55e; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.9rem; box-shadow: 0 10px 28px -6px rgba(34,197,94,.7); transition: transform .2s; }
         #waFloat:hover { transform: scale(1.08); }
         #waFloat::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid #22c55e; animation: waPing 2s ease-out infinite; }
@@ -232,7 +263,6 @@
         details.faq[open] summary i { transform: rotate(180deg); }
         body { padding-bottom: env(safe-area-inset-bottom, 0px); }
 
-        /* ===== بطاقات الأقسام + انتقال ===== */
         .sec-card { position: relative; width: calc(100% - 2rem); max-width: 72rem; margin: 2.25rem auto; padding: 2.5rem 1.25rem; border: 1px solid var(--border); border-radius: 2rem; background: linear-gradient(180deg, rgba(234,179,8,.06), transparent 14rem), var(--panel2); box-shadow: 0 30px 60px -35px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.05); }
         [data-theme="light"] .sec-card { box-shadow: 0 24px 50px -34px rgba(76,29,149,.35), inset 0 1px 0 rgba(255,255,255,.8); }
         @media (min-width: 640px) { .sec-card { padding: 3rem 2rem; } }
@@ -244,7 +274,6 @@
         #top.sec-card::before, #top.sec-card::after { display: none; }
         .sec-anim { opacity: 0; transform: translateY(70px) scale(.95); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
         .sec-anim.in-view { opacity: 1; transform: none; }
-        /* قائمة أنواع المحلات: للعرض فقط وليست للضغط */
         .biz-rail { display: none; pointer-events: none; user-select: none; -webkit-user-select: none; }
         @media (min-width: 1536px) {
           .biz-rail { display: block; position: fixed; top: 50%; transform: translateY(-50%); inset-inline-start: 1rem; width: 10rem; z-index: 30; }
@@ -252,7 +281,6 @@
         }
         .biz-rail li::before { content: ""; width: 5px; height: 5px; border-radius: 9999px; background: var(--gold); flex-shrink: 0; }
 
-        /* ===== تحسين الشكل والانتقالات (v3) ===== */
         .orbs { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
         .orbs i { position: absolute; border-radius: 50%; width: 46rem; height: 46rem; opacity: .5; will-change: transform; animation: orbFloat 22s ease-in-out infinite alternate; }
         .orbs i:nth-child(1) { top: -14rem; inset-inline-end: -10rem; background: radial-gradient(closest-side, rgba(139,92,246,.55), transparent); }
@@ -261,69 +289,55 @@
         [data-theme="light"] .orbs i { opacity: .42; }
         @keyframes orbFloat { to { transform: translate3d(-6rem, 5rem, 0) scale(1.15); } }
 
-        /* هيدر عائم */
         body > header.custom-panel { top: .6rem; margin: .6rem auto 0; width: calc(100% - 1.5rem); max-width: 74rem; border: 1px solid var(--border); border-radius: 1.4rem; }
 
-        /* نص ذهبي لامع */
         html[data-theme] .gold-text, html[data-theme] .from-purple-900\/90 .gold-text { background-size: 220% 100%; animation: goldShift 5s ease-in-out infinite alternate; }
         @keyframes goldShift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
 
-        /* لمعة على الأزرار الذهبية */
         .btn-gold { position: relative; overflow: hidden; isolation: isolate; }
         .btn-gold::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.55) 50%, transparent 70%); transform: translateX(-120%); transition: transform .7s ease; }
         .btn-gold:hover::after { transform: translateX(120%); }
 
-        /* ضوء يتبع المؤشر على البطاقات */
         .hover-card { position: relative; }
         .hover-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(18rem circle at var(--mx, 50%) var(--my, 50%), rgba(234,179,8,.18), transparent 60%); }
         .hover-card:hover::before { opacity: 1; }
         .hover-card > div:first-child { transition: transform .35s cubic-bezier(.3,1.6,.5,1); }
         .hover-card:hover > div:first-child { transform: translateY(-3px) rotate(-6deg) scale(1.06); }
 
-        /* الخطة السنوية تنبض بلطف */
         button[onclick*="plan_4_name"] { animation: glowPulse 3s ease-in-out infinite; }
         @keyframes glowPulse { 0%, 100% { box-shadow: 0 10px 30px -10px rgba(234,179,8,.35); } 50% { box-shadow: 0 14px 44px -6px rgba(234,179,8,.75); } }
 
-        /* بطاقة الهيرو */
         #top.sec-card { padding-block: 3.5rem; background: radial-gradient(40rem 18rem at 50% 0, rgba(234,179,8,.16), transparent 70%), var(--panel2); }
 
-        /* الخط الواصل بين البطاقات يرسم نفسه */
         .sec-anim::before { transform: translateX(-50%) scaleY(0); transform-origin: bottom; transition: transform .8s cubic-bezier(.2,.7,.2,1) .35s; }
         .sec-anim.in-view::before { transform: translateX(-50%) scaleY(1); }
         .sec-anim::after { opacity: 0; transition: opacity .4s .9s; }
         .sec-anim.in-view::after { opacity: 1; }
 
-        /* انتقال مرتبط بالتمرير في المتصفحات الحديثة (بدل الانتقال العادي) */
         @keyframes secScroll { from { opacity: 0; transform: translateY(90px) scale(.9); } to { opacity: 1; transform: none; } }
         @supports (animation-timeline: view()) {
           .sec-anim { opacity: 1; transform: none; transition: none; animation: secScroll linear both; animation-timeline: view(); animation-range: entry 0% entry 16rem; }
         }
-        /* ARBAH device mockups. Images next to this file: arbah-pc.png, arbah-phone.png */
         .devs { direction: ltr; display: flex; align-items: flex-end; justify-content: center; }
         .devs-hero { width: 100%; max-width: 780px; margin-inline: auto; padding: 8px 0 14px; filter: drop-shadow(0 30px 50px rgba(88,28,135,.45)); }
-        /* laptop */
         .dev-lap { position: relative; width: 78%; flex: none; }
         .dev-lap .scr { position: relative; aspect-ratio: 16 / 10; border: 7px solid #1a1428; border-top-width: 9px; border-radius: 14px 14px 3px 3px; overflow: hidden; background: linear-gradient(135deg, #1e0f3a, #0b0615); box-shadow: inset 0 0 0 1px #3d3358, 0 0 0 1px #3d3358; }
         .dev-lap::before { content: ""; position: absolute; z-index: 3; top: 3px; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #3d3358; }
         .dev-lap::after { content: ""; display: block; height: 13px; margin: 0 -7%; border-radius: 0 0 18px 18px; background: radial-gradient(ellipse 11% 55% at 50% 0, #14101f 0 98%, transparent 100%), linear-gradient(#5a5078, #2a2342); box-shadow: 0 10px 18px -6px rgba(0,0,0,.6); }
-        /* phone */
         .dev-ph { position: relative; z-index: 2; width: 30%; flex: none; margin-left: -9%; aspect-ratio: 9 / 18.5; border: 6px solid #1a1428; border-radius: 26px; overflow: hidden; background: linear-gradient(135deg, #1e0f3a, #0b0615); box-shadow: 0 0 0 1px #3d3358, 0 0 44px rgba(139,92,246,.35); }
         .dev-ph::before { content: ""; position: absolute; z-index: 3; top: 5px; left: 50%; width: 30%; height: 6px; margin-left: -15%; border-radius: 6px; background: #0b0615; }
         .dev-ph.solo { width: 46%; max-width: 170px; margin-left: 0; }
         .devs img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
         .devs img.dev-fb { object-fit: contain; padding: 16%; }
-        /* group-order card: several computers + phones */
         .multi { position: relative; direction: ltr; width: 100%; aspect-ratio: 16 / 10; }
         .multi > * { position: absolute; margin: 0; }
         .multi .m1 { width: 60%; left: 0; top: 16%; z-index: 1; }
         .multi .m2 { width: 56%; right: 0; top: 0; z-index: 0; opacity: .8; }
         .multi .m3 { width: 21%; left: 34%; bottom: 0; z-index: 3; transform: rotate(-6deg); }
         .multi .m4 { width: 21%; right: 8%; bottom: 3%; z-index: 3; transform: rotate(5deg); }
-        /* red ribbon sitting above the hero laptop (does not cover the screen) */
         .devs-hero { padding-top: 46px; }
         .rib { position: absolute; z-index: 4; left: 0; bottom: calc(100% + 10px); max-width: 100%; padding: 7px 16px; border-radius: 10px 10px 10px 2px; background: linear-gradient(135deg, #ef4444, #b91c1c); color: #fff; font-weight: 800; font-size: clamp(10px, 1.45vw, 14px); line-height: 1.4; text-align: center; unicode-bidi: plaintext; box-shadow: 0 8px 20px -6px rgba(185,28,28,.7); }
         .rib::after { content: ""; position: absolute; left: 14px; bottom: -7px; border-style: solid; border-width: 7px 7px 0 0; border-color: #b91c1c transparent transparent transparent; }
-        /* live demo built on the real POS screenshot (arbah-pc.png, 1440x900) */
         .demo-scroll { overflow-x: auto; padding-bottom: 6px; }
         .demo { direction: ltr; min-width: 680px; max-width: 1000px; margin: 0 auto; border: 1px solid rgba(139,92,246,.45); border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 30px 70px -20px rgba(88,28,135,.6), 0 0 60px rgba(139,92,246,.25); }
         .demo-bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; background: #1a1428; color: #cbbde2; font: 700 12px/1 system-ui, sans-serif; }
@@ -574,7 +588,7 @@
                 </div>
             </div>
         </div>
-        <div class="hidden" aria-hidden="true" id="visualContainer" style="perspective: 1000px;">
+        <div class="mt-8 flex justify-center" id="visualContainer" style="perspective: 1000px;">
             <div class="custom-panel border border-amber-400/35 rounded-3xl p-5 w-full max-w-lg shadow-2xl transition-transform duration-100 ease-out" id="interactiveDashboard">
                 <div class="flex justify-between items-center mb-4 pb-2.5 border-b border-amber-400/20">
                     <div class="flex gap-1.5">
@@ -715,7 +729,7 @@
     <section id="about-ai" class="sec-card sec-narrow">
         <div class="custom-panel border rounded-3xl p-6 sm:p-8 space-y-3 text-start">
             <h2 class="text-xl sm:text-2xl font-black gold-text" data-i18n="ai_summary_title">نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP</h2>
-            <p id="aiSummaryText" class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="ai_summary_body">توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (الإصدار 5.0.5) لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، المواد الغذائية، ومواد البناء. يعمل البرنامج على نظام Windows للكمبيوتر وعلى أندرويد للهاتف والتابلت، ويدعم الطباعة الصامتة للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب الأرباح، ومتابعة الديون، والنسخ الاحتياطي، وسجل العمليات والصلاحيات. تشمل الباقات المعروضة: تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، بالإضافة إلى عروض المجموعات حسب الطلب، مع تجربة مجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com.</p>
+            <p id="aiSummaryText" class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="ai_summary_body">توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.5) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com.</p>
         </div>
     </section>
 
@@ -909,8 +923,8 @@
                 prod_1: "حماية شاشة", prod_2: "صيانة / فلاش", prod_3: "سماعات لاسلكية",
                 cart_title: "محتويات الفاتورة", cart_items_label: "عناصر", cart_total: "المجموع الإجمالي:", cart_profit: "ربح هذه الفاتورة:",
                 cart_checkout: "إتمام وطباعة الفاتورة صامتاً ↗", cart_printed: "✓ تم طباعة الفاتورة بنجاح!",
-                page_title: "ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون",
-                page_desc: "ARBAH GROUP: برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح.",
+                page_title: "ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون في الجزائر",
+                page_desc: "ARBAH GROUP: برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف في الجزائر، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح والصلاحيات.",
                 dl_warn_title: "تحميل آمن من موقعنا الرسمي",
                 dl_warn_desc: "قد يعرض Windows أو Google Play Protect تنبيهاً عند التثبيت لأن البرنامج جديد وغير موقّع رقمياً بعد، وهذا لا يعني أنه ضار. حمّله من هذه الصفحة فقط. في Windows اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال»، وفي الأندرويد اسمح بالتثبيت من المتصفح ثم اختر «تثبيت على أي حال».",
                 contact_title: "اتصل بنا", contact_subtitle: "نرد على استفساراتك وطلبات التفعيل في أقرب وقت",
@@ -923,7 +937,7 @@
                 form_submit: "إرسال الطلب (OK)", form_cancel: "إلغاء",
                 success_title: "شكرا لك", success_desc: "فتحنا لك واتساب برسالة جاهزة. اضغط «إرسال» هناك لإتمام طلبك، وسيرد عليك فريقنا التقني في أقرب وقت.", success_btn: "حسناً",
                 ai_summary_title: "نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP",
-                ai_summary_body: "توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (الإصدار 5.0.5) لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، المواد الغذائية، ومواد البناء. يعمل البرنامج على نظام Windows للكمبيوتر وعلى أندرويد للهاتف والتابلت، ويدعم الطباعة الصامتة للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب الأرباح، ومتابعة الديون، والنسخ الاحتياطي، وسجل العمليات والصلاحيات. تشمل الباقات المعروضة: تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، بالإضافة إلى عروض المجموعات حسب الطلب، مع تجربة مجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com."
+                ai_summary_body: "توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.5) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com."
             },
             fr: {
                 brand_name: "ARBAH GROUP", brand_sub: "Applications sur mesure",
@@ -978,8 +992,8 @@
                 prod_1: "Film protection", prod_2: "Réparation / Flash", prod_3: "Écouteurs sans fil",
                 cart_title: "Contenu de la facture", cart_items_label: "articles", cart_total: "Total général :", cart_profit: "Bénéfice de cette facture :",
                 cart_checkout: "Valider et imprimer silencieusement ↗", cart_printed: "✓ Facture imprimée avec succès !",
-                page_title: "ARBAH GROUP - Logiciels de comptabilité, ventes et stock",
-                page_desc: "ARBAH GROUP : logiciels de comptabilité, de ventes et de stock pour PC et mobile, avec impression des factures et codes-barres et suivi des dettes et profits.",
+                page_title: "ARBAH GROUP - Logiciels de comptabilité, ventes et stock en Algérie",
+                page_desc: "ARBAH GROUP : logiciels de comptabilité, de ventes et de stock pour PC et mobile en Algérie, avec impression des factures et codes-barres et suivi des dettes et profits.",
                 dl_warn_title: "Téléchargement sûr depuis notre site officiel",
                 dl_warn_desc: "Windows ou Google Play Protect peut afficher un avertissement à l'installation, car l'application est récente et pas encore signée numériquement ; cela ne signifie pas qu'elle est dangereuse. Téléchargez-la uniquement depuis cette page. Sous Windows, cliquez sur « Informations complémentaires » puis « Exécuter quand même » ; sous Android, autorisez l'installation depuis le navigateur puis choisissez « Installer quand même ».",
                 contact_title: "Contactez-nous", contact_subtitle: "Nous répondons à vos questions et demandes d'activation dans les meilleurs délais",
@@ -992,7 +1006,7 @@
                 form_submit: "Envoyer (OK)", form_cancel: "Annuler",
                 success_title: "Merci", success_desc: "WhatsApp s'est ouvert avec un message prêt. Appuyez sur « Envoyer » pour finaliser votre demande ; notre équipe technique vous répondra rapidement.", success_btn: "D'accord",
                 ai_summary_title: "Aperçu complet du logiciel ARBAH et d'ARBAH GROUP",
-                ai_summary_body: "ARBAH GROUP propose le logiciel ARBAH de comptabilité, de ventes et de gestion de stock (version 5.0.5) pour divers commerces : téléphones et accessoires, réparation, restaurants et cafés, hôtels, vêtements, alimentation et matériaux de construction. Il fonctionne sous Windows sur PC et sur Android (téléphone et tablette), avec impression thermique silencieuse (80mm/58mm), factures A4 et codes-barres, calcul des bénéfices, suivi des dettes, sauvegarde, journal des opérations et permissions. Offres : application PC + mobile 1 an à 5000 DA, application PC à vie à 12000 DA, application mobile vente et gestion à 3000 DA, ainsi que des offres multi-appareils sur demande, avec essai gratuit, paiement par CCP ou BaridiMob et contact sur WhatsApp +213773696285 ou e-mail arbahcom.here@gmail.com."
+                ai_summary_body: "ARBAH GROUP propose le logiciel ARBAH (ARBAH POS - version 5.0.5) de gestion commerciale, de comptabilité, de ventes et de stock en Algérie pour divers commerces : téléphones et accessoires, réparation, restaurants et cafés, hôtels, vêtements, épicerie et alimentation, et matériaux de construction. Il fonctionne sous Windows sur PC et sur Android (téléphone et tablette), avec impression thermique silencieuse (80mm/58mm), factures A4 et codes-barres, calcul des bénéfices nets, suivi des dettes clients/fournisseurs, clôture de caisse, journal des opérations, permissions utilisateurs, sauvegarde/restauration et liaison à l'empreinte matérielle. Offres : application mobile vente et gestion à 3000 DA, application PC + mobile 1 an à 5000 DA, application PC à vie à 12000 DA, ainsi que des offres multi-appareils sur demande, avec essai gratuit, paiement par CCP ou BaridiMob et contact sur WhatsApp +213773696285 ou e-mail arbahcom.here@gmail.com."
             },
             en: {
                 brand_name: "ARBAH GROUP", brand_sub: "Custom Applications",
@@ -1047,8 +1061,8 @@
                 prod_1: "Screen Protector", prod_2: "Repair / Flash", prod_3: "Wireless Earbuds",
                 cart_title: "Invoice Items", cart_items_label: "items", cart_total: "Grand Total:", cart_profit: "Profit on this invoice:",
                 cart_checkout: "Complete & Print Silently ↗", cart_printed: "✓ Invoice printed successfully!",
-                page_title: "ARBAH GROUP - Accounting, Sales & Inventory Software",
-                page_desc: "ARBAH GROUP: accounting, sales and inventory software for PC and mobile, with invoice and barcode printing and debt and profit tracking.",
+                page_title: "ARBAH GROUP - Accounting, Sales & Inventory Software in Algeria",
+                page_desc: "ARBAH GROUP: accounting, sales and inventory software for PC and mobile in Algeria, with invoice and barcode printing and debt and profit tracking.",
                 dl_warn_title: "Safe download from our official site",
                 dl_warn_desc: "Windows or Google Play Protect may show a warning during installation because the app is new and not digitally signed yet; this doesn't mean it is harmful. Download it from this page only. On Windows, click “More info” then “Run anyway”; on Android, allow installation from your browser, then choose “Install anyway”.",
                 contact_title: "Contact us", contact_subtitle: "We reply to questions and activation requests as soon as possible",
@@ -1061,7 +1075,7 @@
                 form_submit: "Send Request (OK)", form_cancel: "Cancel",
                 success_title: "Thank You", success_desc: "WhatsApp opened with a ready message. Press “Send” there to complete your request; our technical team will reply shortly.", success_btn: "OK",
                 ai_summary_title: "Complete Overview of ARBAH Software & ARBAH GROUP",
-                ai_summary_body: "ARBAH GROUP provides ARBAH accounting, sales, and inventory management software (version 5.0.5) for businesses including phones and accessories, repair, restaurants and cafés, hotels, clothing, groceries, and building materials. It runs on Windows PCs and Android phones or tablets, supporting silent thermal printing (80mm/58mm), A4 invoices, barcode labels, profit calculation, debt tracking, backup/restore, operation logs, and user permissions. Packages include PC + mobile app for 1 year at 5000 DZD, lifetime PC app at 12000 DZD, mobile sales and management app at 3000 DZD, plus custom multi-device offers, with a free trial, payment via CCP or BaridiMob, and support via WhatsApp +213773696285 or email arbahcom.here@gmail.com."
+                ai_summary_body: "ARBAH GROUP provides ARBAH (ARBAH POS - version 5.0.5) business management, accounting, sales, and inventory software in Algeria for businesses including phones and accessories, repair, restaurants and cafés, hotels, clothing, grocery and food, and building materials. It runs on Windows PCs and Android phones or tablets, supporting instant silent printing for thermal receipts (80mm/58mm), A4 invoices, and barcode labels, net profit calculation, customer/supplier debt tracking, cash closing, operation logs, user permissions, backup/restore, and hardware fingerprint licensing. Offers include mobile sales and management app at 3000 DZD, PC + mobile app for 1 year at 5000 DZD, lifetime PC app at 12000 DZD, plus custom multi-device offers, with a free trial, payment via CCP or BaridiMob, and support via WhatsApp +213773696285 or email arbahcom.here@gmail.com."
             }
         };
 
