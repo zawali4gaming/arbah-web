@@ -20,9 +20,10 @@
     <meta property="og:site_name" content="ARBAH GROUP">
     <meta property="og:title" content="ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون">
     <meta property="og:description" content="برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح.">
-    <meta property="og:image" content="https://arbah-group.com/icon.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="1200">
+    <meta property="og:image" content="https://arbah-group.com/arbah-pc.png">
+    <meta property="og:image:width" content="1440">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:alt" content="واجهة برنامج أرباح لإدارة المبيعات والمخزون">
     <meta property="og:url" content="https://arbah-group.com/">
     <meta property="og:locale" content="ar_AR">
     <link rel="canonical" href="https://arbah-group.com/">
@@ -59,7 +60,7 @@
           "@type": "SoftwareApplication",
           "@id": "https://arbah-group.com/#software",
           "name": "برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (ARBAH POS)",
-          "softwareVersion": "5.0.5",
+          "softwareVersion": "5.0.6",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Windows, Android",
           "inLanguage": ["ar", "fr", "en"],
@@ -157,7 +158,7 @@
       ]
     }
     </script>
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -304,7 +305,7 @@
         .hover-card > div:first-child { transition: transform .35s cubic-bezier(.3,1.6,.5,1); }
         .hover-card:hover > div:first-child { transform: translateY(-3px) rotate(-6deg) scale(1.06); }
 
-        button[onclick*="plan_4_name"] { animation: glowPulse 3s ease-in-out infinite; }
+        .offer-popular { animation: glowPulse 3s ease-in-out infinite; }
         @keyframes glowPulse { 0%, 100% { box-shadow: 0 10px 30px -10px rgba(234,179,8,.35); } 50% { box-shadow: 0 14px 44px -6px rgba(234,179,8,.75); } }
 
         #top.sec-card { padding-block: 3.5rem; background: radial-gradient(40rem 18rem at 50% 0, rgba(234,179,8,.16), transparent 70%), var(--panel2); }
@@ -394,27 +395,27 @@
     <header class="sticky top-0 z-50 custom-panel">
         <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center gap-3">
             <a href="#top" class="flex items-center gap-3 group">
-                <div class="w-12 h-12 rounded-full overflow-hidden shadow-lg shadow-amber-500/20 border-2 border-amber-400/80 group-hover:scale-105 transition">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full overflow-hidden shadow-lg shadow-amber-500/20 border-2 border-amber-400/80 group-hover:scale-105 transition">
                     <img src="icon.png" alt="ARBAH GROUP Logo" class="w-full h-full object-cover">
                 </div>
                 <div class="flex flex-col">
-                    <span class="font-black text-2xl tracking-wider gold-text leading-none" data-i18n="brand_name">ARBAH GROUP</span>
-                    <span class="text-xs sm:text-sm font-bold tracking-wide mt-0.5" data-i18n="brand_sub">تطبيقات حسب الطلب</span>
+                    <span class="font-black text-lg sm:text-2xl tracking-wider gold-text leading-none" data-i18n="brand_name">ARBAH GROUP</span>
+                    <span class="hidden sm:block text-sm font-bold tracking-wide mt-0.5" data-i18n="brand_sub">تطبيقات حسب الطلب</span>
                 </div>
             </a>
             <div class="flex flex-wrap items-center gap-2">
                 <div id="langSwitch" class="lang-group" role="group" aria-label="Language">
-                    <button type="button" class="lang-btn" data-lang="ar" aria-pressed="true">العربية</button>
-                    <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">Français</button>
-                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+                    <button type="button" class="lang-btn" data-lang="ar" aria-pressed="true" aria-label="العربية"><span class="hidden sm:inline">العربية</span><span class="sm:hidden">ع</span></button>
+                    <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false" aria-label="Français"><span class="hidden sm:inline">Français</span><span class="sm:hidden">FR</span></button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English"><span class="hidden sm:inline">English</span><span class="sm:hidden">EN</span></button>
                 </div>
                 <button id="motionToggle" type="button" class="theme-toggle" style="display:none" aria-label="Enable animations" title="Enable animations" data-i18n-aria="motion_aria"><i class="fa-solid fa-bolt"></i></button>
                 <button id="themeToggle" type="button" class="theme-toggle" aria-label="Toggle theme" data-i18n-aria="theme_aria"><i class="fa-solid fa-sun"></i></button>
-                <button type="button" onclick="openActivationModal()" class="btn-gold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5">
+                <button type="button" onclick="openActivationModal()" class="btn-gold text-xs px-3 sm:px-4 py-2.5 rounded-xl transition flex items-center gap-1.5">
                     <i class="fa-solid fa-key"></i>
                     <span data-i18n="nav_activation">طلب التفعيل</span>
                 </button>
-                <a href="https://wa.me/213773696285" data-wa target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition flex items-center gap-2 shadow-md shadow-emerald-600/20">
+                <a href="https://wa.me/213773696285" data-wa target="_blank" rel="noopener" class="hidden sm:flex bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition flex items-center gap-2 shadow-md shadow-emerald-600/20">
                     <i class="fa-brands fa-whatsapp text-base"></i>
                     <span data-i18n="nav_whatsapp">واتساب</span>
                 </a>
@@ -434,7 +435,7 @@
                 <span data-i18n="hero_new">جديد</span>
             </span>
             <i class="fa-solid fa-wand-magic-sparkles text-amber-400"></i>
-            <span data-i18n="hero_badge">الإصدار 5.0.5 متوفر الآن</span>
+            <span data-i18n="hero_badge">الإصدار 5.0.6 متوفر الآن</span>
         </div>
 
         <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black leading-[1.3]">
@@ -443,20 +444,20 @@
         </h1>
         <p class="text-base sm:text-lg font-bold text-slate-300" data-i18n="hero_title_3">برنامج محاسبة ومبيعات يعمل على الكمبيوتر والهاتف</p>
 
-        <p class="text-slate-300 max-w-xl mx-auto lg:mx-0 text-xs sm:text-sm leading-relaxed" data-i18n="hero_desc">تستطيع متابعة تجارتك من أي مكان، ومعرفة أرباحك تلقائياً، وتتبّع ديون الزبائن والموردين. صُمم للتجار وأصحاب المحلات، مع فيديوهات وصور تشرح الاستعمال.</p>
+        <p class="text-slate-300 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base leading-relaxed" data-i18n="hero_desc">تستطيع متابعة تجارتك من أي مكان، ومعرفة أرباحك تلقائياً، وتتبّع ديون الزبائن والموردين. صُمم للتجار وأصحاب المحلات، مع فيديوهات وصور تشرح الاستعمال.</p>
 
         <div class="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start items-center gap-3 pt-2">
-            <button type="button" onclick="openActivationModal()" class="w-full sm:w-auto px-6 py-3 btn-gold rounded-2xl transition text-sm flex items-center justify-center gap-2.5">
-                <i class="fa-solid fa-headset text-lg"></i>
-                <span data-i18n="btn_contact_team">تواصل مع فريقنا التقني</span>
-            </button>
-            <a href="#products" class="w-full sm:w-auto px-5 py-3 btn-royal font-bold rounded-2xl transition text-sm flex items-center justify-center gap-2">
-                <i class="fa-solid fa-download text-amber-400"></i>
+            <a href="#products" class="w-full sm:w-auto px-6 py-3.5 btn-gold rounded-2xl transition text-sm sm:text-base flex items-center justify-center gap-2.5">
+                <i class="fa-solid fa-download text-lg"></i>
                 <span data-i18n="btn_products">حمّل النسخة التجريبية وجرّب مجاناً</span>
             </a>
+            <button type="button" onclick="openActivationModal()" class="w-full sm:w-auto px-5 py-3 btn-royal font-bold rounded-2xl transition text-sm flex items-center justify-center gap-2">
+                <i class="fa-solid fa-headset text-amber-400"></i>
+                <span data-i18n="btn_contact_team">تواصل مع فريقنا التقني</span>
+            </button>
         </div>
 
-        <ul class="flex flex-wrap justify-center lg:justify-start gap-x-5 gap-y-2 text-[11px] sm:text-xs font-bold text-slate-300 pt-1">
+        <ul class="flex flex-wrap justify-center lg:justify-start gap-x-5 gap-y-2 text-xs sm:text-sm font-bold text-slate-300 pt-1">
             <li class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i><span data-i18n="chip_1">تجربة مجانية</span></li>
             <li class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i><span data-i18n="chip_2">دعم عبر واتساب</span></li>
             <li class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i><span data-i18n="chip_3">فيديوهات وصور لشرح الاستعمال</span></li>
@@ -474,8 +475,8 @@
             <div class="w-20 h-20 shrink-0 rounded-3xl bg-amber-500/15 text-amber-400 border border-amber-400/30 flex items-center justify-center text-4xl"><i class="fa-solid fa-shield-halved"></i></div>
             <div class="text-center md:text-start space-y-3">
                 <h2 class="text-xl sm:text-2xl font-black gold-text" data-i18n="sec_title">أوقف السرقة والاختلاس في محلك</h2>
-                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="sec_desc">البرنامج يوفّر الأمان لأموال التاجر: كل عملية تُسجَّل باسم من قام بها، ولكل مستخدم صلاحياته، والصندوق يُغلق بوردية، والمخزون يُجرد، فتعرف أين ذهب كل دينار.</p>
-                <ul class="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-[11px] sm:text-xs font-bold text-slate-300">
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="sec_desc">البرنامج يوفّر الأمان لأموال التاجر: كل عملية تُسجَّل باسم من قام بها، ولكل مستخدم صلاحياته، والصندوق يُغلق بوردية، والمخزون يُجرد، فتعرف أين ذهب كل دينار.</p>
+                <ul class="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-xs sm:text-sm font-bold text-slate-300">
                     <li class="flex items-center gap-1.5"><i class="fa-solid fa-clipboard-list text-amber-400"></i><span data-i18n="sec_1">سجل العمليات باسم المستخدم</span></li>
                     <li class="flex items-center gap-1.5"><i class="fa-solid fa-user-lock text-amber-400"></i><span data-i18n="sec_2">صلاحيات لكل مستخدم</span></li>
                     <li class="flex items-center gap-1.5"><i class="fa-solid fa-cash-register text-amber-400"></i><span data-i18n="sec_3">إغلاق الصندوق وجرد المخزون</span></li>
@@ -488,31 +489,31 @@
     <section id="products" class="scroll-target sec-card">
         <div class="text-center mb-10">
             <h2 class="text-2xl sm:text-3xl font-black gold-text inline-block" data-i18n="products_title">برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف</h2>
-            <p class="text-xs sm:text-sm text-slate-300 mt-2" data-i18n="products_subtitle">اختر ما يناسب نشاطك التجاري</p>
+            <p class="text-sm sm:text-base text-slate-300 mt-2" data-i18n="products_subtitle">اختر ما يناسب نشاطك التجاري</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div class="custom-panel hover-card border rounded-3xl p-6 flex flex-col gap-4 shadow-xl">
                 <div class="w-12 h-12 bg-amber-500/15 text-amber-400 border border-amber-400/30 rounded-2xl flex items-center justify-center text-xl"><i class="fa-brands fa-windows"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="prod_pc_title">أرباح للكمبيوتر</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="prod_pc_desc">برنامج محاسبة ومخزون لنظام Windows، مع طباعة فورية للفواتير والباركود.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="prod_pc_desc">برنامج محاسبة ومخزون لنظام Windows، مع طباعة فورية للفواتير والباركود.</p>
                 <div class="devs flex-1"><div class="dev-lap" style="width:100%"><div class="scr"><img src="arbah-pc.png" alt="ARBAH PC" loading="lazy" onerror="this.onerror=null;this.src='icon.png';this.classList.add('dev-fb')"></div></div></div>
                 <a id="dl-exe" href="https://apps.microsoft.com/detail/9ph9wl22j7z2" target="_blank" rel="noopener" class="px-5 py-3.5 btn-gold rounded-xl transition text-xs sm:text-sm flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-download"></i><span data-i18n="btn_download_pc">تطبيق الكمبيوتر (ميكروسوفت) (EXE)</span>
+                    <i class="fa-brands fa-microsoft"></i><span data-i18n="btn_download_pc">نسخة الحاسوب من ميكروسوفت ستور</span>
                 </a>
             </div>
             <div class="custom-panel hover-card border rounded-3xl p-6 flex flex-col gap-4 shadow-xl">
                 <div class="w-12 h-12 bg-emerald-500/15 text-emerald-400 border border-emerald-400/30 rounded-2xl flex items-center justify-center text-xl"><i class="fa-brands fa-android"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="prod_phone_title">أرباح للهاتف</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="prod_phone_desc">نسخة الأندرويد من برنامج المحاسبة، للعمل من الهاتف أو الطابلت.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="prod_phone_desc">نسخة الأندرويد من برنامج المحاسبة، للعمل من الهاتف أو الطابلت.</p>
                 <div class="devs flex-1"><div class="dev-ph solo"><img src="arbah-phone.png" alt="ARBAH phone" loading="lazy" onerror="this.onerror=null;this.src='icon.png';this.classList.add('dev-fb')"></div></div>
                 <a href="https://play.google.com/store/apps/details?id=com.arbah.app" data-dl="apk" target="_blank" rel="noopener" class="px-5 py-3.5 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold rounded-xl shadow-lg shadow-emerald-600/25 transition text-xs sm:text-sm flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-download"></i><span data-i18n="btn_download_apk">تحميل نسخة الهاتف (APK)</span>
+                    <i class="fa-brands fa-google-play"></i><span data-i18n="btn_download_apk">نسخة الهاتف من غوغل بلاي</span>
                 </a>
             </div>
             <div class="custom-panel hover-card border rounded-3xl p-6 flex flex-col gap-4 shadow-xl">
                 <div class="flex items-center gap-2 text-amber-300 text-2xl"><i class="fa-solid fa-desktop"></i><i class="fa-solid fa-mobile-screen"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="prod_group_title">اطلب عدة هواتف أو حواسيب</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="prod_group_desc">تملك أكثر من محل أو تحتاج عدة أجهزة؟ أرسل لنا عدد الأجهزة ونوع نشاطك ونجهّز لك عرضاً خاصاً.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="prod_group_desc">تملك أكثر من محل أو تحتاج عدة أجهزة؟ أرسل لنا عدد الأجهزة ونوع نشاطك ونجهّز لك عرضاً خاصاً.</p>
                 <div class="devs flex-1 items-center">
                     <div class="multi">
                         <div class="dev-lap m2"><div class="scr"><img src="arbah-pc.png" alt="ARBAH PC" loading="lazy" onerror="this.onerror=null;this.src='icon.png';this.classList.add('dev-fb')"></div></div>
@@ -524,14 +525,6 @@
                 <a id="groupOrder" href="https://wa.me/213773696285" data-wa target="_blank" rel="noopener" class="px-5 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl transition text-xs sm:text-sm flex items-center justify-center gap-2">
                     <i class="fa-brands fa-whatsapp text-base"></i><span data-i18n="btn_group_order">اطلب عبر واتساب</span>
                 </a>
-            </div>
-        </div>
-
-        <div class="mt-8 max-w-3xl mx-auto custom-panel border border-emerald-400/30 rounded-2xl p-4 flex gap-3 items-start text-start">
-            <i class="fa-solid fa-shield-halved text-emerald-400 mt-1"></i>
-            <div>
-                <p class="font-bold text-sm text-amber-300" data-i18n="dl_warn_title">تحميل آمن من موقعنا الرسمي</p>
-                <p class="text-xs text-slate-300 leading-relaxed mt-1" data-i18n="dl_warn_desc">قد يعرض Windows أو Google Play Protect تنبيهاً عند التثبيت لأن البرنامج جديد وغير موقّع رقمياً بعد، وهذا لا يعني أنه ضار. حمّله من هذه الصفحة فقط. في Windows اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال»، وفي الأندرويد اسمح بالتثبيت من المتصفح ثم اختر «تثبيت على أي حال».</p>
             </div>
         </div>
     </section>
@@ -550,7 +543,7 @@
         </div>
         <!-- أنواع المحلات (للعرض فقط) -->
         <div class="biz-inline mt-6 text-center" aria-hidden="false">
-            <p class="text-xs text-slate-300 mb-3" data-i18n="biz_title">مناسب لكل أنواع المحلات</p>
+            <p class="text-sm text-slate-300 mb-3" data-i18n="biz_title">مناسب لكل أنواع المحلات</p>
             <div class="flex flex-wrap justify-center gap-2 text-xs font-bold">
                 <span class="custom-panel border rounded-full px-3.5 py-1.5">📱 <span data-i18n="biz_1">الهواتف والإكسسوارات</span></span>
                 <span class="custom-panel border rounded-full px-3.5 py-1.5">🛠️ <span data-i18n="biz_2">تصليح وصيانة</span></span>
@@ -569,9 +562,10 @@
         <div class="text-center mb-6">
             <span class="text-amber-400 uppercase text-xs font-extrabold tracking-widest" data-i18n="pos_badge">تجربة حية</span>
             <h2 class="text-2xl sm:text-3xl font-bold mt-1" data-i18n="pos_title">جرب شاشة المبيعات التفاعلية لبرنامج أرباح</h2>
-            <p class="text-xs text-slate-300 mt-1" data-i18n="pos_desc">انقر على أي منتج لإضافته إلى الفاتورة، وشاهد المجموع وربحك فوراً</p>
+            <p class="text-sm text-slate-300 mt-1" data-i18n="pos_desc">انقر على أي منتج لإضافته إلى الفاتورة، وشاهد المجموع وربحك فوراً</p>
         </div>
-        <div class="demo-scroll">
+        <!-- شاشة البرنامج الحقيقية للحاسوب، ونقطة البيع المبسطة للهاتف والطابلت -->
+        <div class="demo-scroll hidden lg:block">
             <div class="demo" id="liveDemo">
                 <div class="demo-bar"><i></i><i></i><i></i><span>ARBAH POS</span><b class="live"><u></u>LIVE</b></div>
                 <div class="demo-screen">
@@ -588,7 +582,7 @@
                 </div>
             </div>
         </div>
-        <div class="mt-8 flex justify-center" id="visualContainer" style="perspective: 1000px;">
+        <div class="flex lg:hidden justify-center" id="visualContainer" style="perspective: 1000px;">
             <div class="custom-panel border border-amber-400/35 rounded-3xl p-5 w-full max-w-lg shadow-2xl transition-transform duration-100 ease-out" id="interactiveDashboard">
                 <div class="flex justify-between items-center mb-4 pb-2.5 border-b border-amber-400/20">
                     <div class="flex gap-1.5">
@@ -650,17 +644,17 @@
             <div class="custom-panel hover-card p-6 rounded-3xl border space-y-3 shadow-xl">
                 <div class="w-12 h-12 bg-amber-500/15 text-amber-400 border border-amber-400/30 rounded-2xl flex items-center justify-center text-xl"><i class="fa-solid fa-print"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="feat_1_title">طباعة صامتة فورية</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="feat_1_desc">يدعم الطباعة الفورية الصامتة بدون أي نوافذ تأكيد، للوصلات الحرارية (80mm/58mm)، فواتير A4، وملصقات الباركود.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="feat_1_desc">يدعم الطباعة الفورية الصامتة بدون أي نوافذ تأكيد، للوصلات الحرارية (80mm/58mm)، فواتير A4، وملصقات الباركود.</p>
             </div>
             <div class="custom-panel hover-card p-6 rounded-3xl border space-y-3 shadow-xl">
                 <div class="w-12 h-12 bg-emerald-500/15 text-emerald-400 border border-emerald-400/30 rounded-2xl flex items-center justify-center text-xl"><i class="fa-solid fa-chart-line"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="feat_2_title">تقارير وأرباح دقيقة</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="feat_2_desc">حساب تلقائي لصافي أرباح اليوم والشهر، متابعة ديون الزبائن والموردين، وتصدير واسترجاع قواعد البيانات بسهولة.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="feat_2_desc">حساب تلقائي لصافي أرباح اليوم والشهر، متابعة ديون الزبائن والموردين، وتصدير واسترجاع قواعد البيانات بسهولة.</p>
             </div>
             <div class="custom-panel hover-card p-6 rounded-3xl border space-y-3 shadow-xl">
                 <div class="w-12 h-12 bg-purple-500/20 text-amber-300 border border-amber-400/30 rounded-2xl flex items-center justify-center text-xl"><i class="fa-solid fa-shield-halved"></i></div>
                 <h3 class="font-bold text-lg" data-i18n="feat_3_title">حماية وترخيص إلكتروني</h3>
-                <p class="text-xs text-slate-300 leading-relaxed" data-i18n="feat_3_desc">نظام حماية موثوق يربط التفعيل ببصمة العتاد الثابتة للحاسوب لضمان حقوقك واستدامة اشتراكات عملائك.</p>
+                <p class="text-sm text-slate-300 leading-relaxed" data-i18n="feat_3_desc">نظام حماية موثوق يربط التفعيل ببصمة العتاد الثابتة للحاسوب لضمان حقوقك واستدامة اشتراكات عملائك.</p>
             </div>
         </div>
         <div class="text-center mt-10">
@@ -673,34 +667,36 @@
     <!-- Offers -->
     <section id="offers" class="scroll-target sec-card sec-narrow text-center">
         <h2 class="text-2xl sm:text-3xl font-black gold-text inline-block mb-2" data-i18n="offers_title">باقات وعروض التطبيقات</h2>
-        <p class="text-xs sm:text-sm text-slate-300 mb-8" data-i18n="offers_subtitle">اختر ما يناسب محلك: حاسوب، هاتف، أو الاثنين معاً</p>
+        <p class="text-sm sm:text-base text-slate-300 mb-8" data-i18n="offers_subtitle">اختر ما يناسب محلك: حاسوب، هاتف، أو الاثنين معاً</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-bold">
-            <button type="button" onclick="openActivationModal('offer_1_name')" class="custom-panel hover-card p-5 rounded-2xl border shadow-md w-full cursor-pointer">
+            <button type="button" onclick="openActivationModal('offer_1_name')" class="offer-popular custom-panel hover-card p-5 pt-7 rounded-2xl border-2 border-amber-400 shadow-md w-full cursor-pointer">
+                <span class="absolute -top-3.5 inset-x-0 mx-auto w-max btn-gold text-xs px-3.5 py-1 rounded-full flex items-center gap-1.5"><i class="fa-solid fa-star"></i><span data-i18n="offer_popular">الأكثر طلباً</span></span>
                 <div class="w-12 h-12 mx-auto mb-3 bg-amber-500/15 text-amber-400 rounded-2xl flex items-center justify-center text-xl border border-amber-400/30 gap-1"><i class="fa-solid fa-desktop"></i></div>
                 <p class="text-amber-400 text-sm mb-1.5" data-i18n="offer_1_name">تطبيق الحاسوب + تطبيق الهاتف</p>
-                <p class="text-[11px] text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_1_desc">تطبيق حاسوب للبيع والتسيير مع تطبيق هاتف لمراقبة العمال والتقارير</p>
+                <p class="text-sm text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_1_desc">تطبيق حاسوب للبيع والتسيير مع تطبيق هاتف لمراقبة العمال والتقارير</p>
                 <p class="text-2xl font-black gold-text">5000 <span class="text-sm" data-i18n="cur">د.ج</span></p>
-                <p class="text-[11px] text-slate-400 mt-1.5" data-i18n="offer_1_term">تفعيل لمدة سنة</p>
+                <p class="text-xs text-slate-400 mt-1.5" data-i18n="offer_1_term">تفعيل لمدة سنة</p>
             </button>
             <button type="button" onclick="openActivationModal('offer_2_name')" class="custom-panel hover-card p-5 rounded-2xl border shadow-md w-full cursor-pointer">
                 <div class="w-12 h-12 mx-auto mb-3 bg-amber-500/15 text-amber-400 rounded-2xl flex items-center justify-center text-xl border border-amber-400/30"><i class="fa-solid fa-infinity"></i></div>
                 <p class="text-amber-400 text-sm mb-1.5" data-i18n="offer_2_name">تطبيق الحاسوب مدى الحياة</p>
-                <p class="text-[11px] text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_2_desc">تطبيق حاسوب للبيع والتسيير، مفعّل مدى الحياة</p>
+                <p class="text-sm text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_2_desc">تطبيق حاسوب للبيع والتسيير، مفعّل مدى الحياة</p>
                 <p class="text-2xl font-black gold-text">12000 <span class="text-sm" data-i18n="cur">د.ج</span></p>
-                <p class="text-[11px] text-slate-400 mt-1.5" data-i18n="offer_2_term">تفعيل مدى الحياة</p>
+                <p class="text-xs text-slate-400 mt-1.5" data-i18n="offer_2_term">تفعيل مدى الحياة</p>
             </button>
             <button type="button" onclick="openActivationModal('offer_3_name')" class="custom-panel hover-card p-5 rounded-2xl border shadow-md w-full cursor-pointer">
                 <div class="w-12 h-12 mx-auto mb-3 bg-amber-500/15 text-amber-400 rounded-2xl flex items-center justify-center text-xl border border-amber-400/30"><i class="fa-solid fa-mobile-screen-button"></i></div>
                 <p class="text-amber-400 text-sm mb-1.5" data-i18n="offer_3_name">تطبيق الهاتف للبيع والتسيير</p>
-                <p class="text-[11px] text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_3_desc">تطبيق هاتف للبيع وتسيير التجارة بكل أنواعها</p>
+                <p class="text-sm text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_3_desc">تطبيق هاتف للبيع وتسيير التجارة بكل أنواعها</p>
                 <p class="text-2xl font-black gold-text">3000 <span class="text-sm" data-i18n="cur">د.ج</span></p>
+                <p class="text-xs text-slate-400 mt-1.5" data-i18n="offer_3_term">تفعيل لمدة سنة</p>
             </button>
             <button type="button" onclick="contactGroupOffer()" class="custom-panel hover-card p-5 rounded-2xl border shadow-md w-full cursor-pointer">
                 <div class="w-12 h-12 mx-auto mb-3 bg-amber-500/15 text-amber-400 rounded-2xl flex items-center justify-center text-xl border border-amber-400/30"><i class="fa-solid fa-layer-group"></i></div>
                 <p class="text-amber-400 text-sm mb-1.5" data-i18n="offer_4_name">مجموعة حواسيب أو هواتف</p>
-                <p class="text-[11px] text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_4_desc">لعدة أجهزة: تواصل معنا لطلب الخدمة مع ذكر عدد الأجهزة ونوع التجارة</p>
+                <p class="text-sm text-slate-300 font-normal leading-relaxed mb-3" data-i18n="offer_4_desc">لعدة أجهزة: تواصل معنا لطلب الخدمة مع ذكر عدد الأجهزة ونوع التجارة</p>
                 <p class="text-base font-black gold-text" data-i18n="offer_4_price">السعر حسب الطلب</p>
-                <p class="text-[11px] text-emerald-400 mt-1.5"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="offer_4_btn">تواصل معنا عبر واتساب</span></p>
+                <p class="text-xs text-emerald-400 mt-1.5"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="offer_4_btn">تواصل معنا عبر واتساب</span></p>
             </button>
         </div>
     </section>
@@ -708,18 +704,18 @@
     <!-- Payment -->
     <section id="payment" class="scroll-target sec-card sec-narrow text-center">
         <h2 class="text-2xl sm:text-3xl font-black gold-text inline-block mb-2" data-i18n="pay_title">طرق الدفع</h2>
-        <p class="text-xs sm:text-sm text-slate-300 mb-8" data-i18n="pay_subtitle">ادفع بسهولة من هاتفك أو من مكتب البريد</p>
+        <p class="text-sm sm:text-base text-slate-300 mb-8" data-i18n="pay_subtitle">ادفع بسهولة من هاتفك أو من مكتب البريد</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto text-start">
             <div class="custom-panel hover-card border rounded-2xl p-5 flex items-center gap-4">
                 <span class="w-12 h-12 shrink-0 rounded-2xl bg-amber-500/15 text-amber-400 border border-amber-400/30 flex items-center justify-center text-xl"><i class="fa-solid fa-building-columns"></i></span>
-                <span><span class="block font-black text-lg" data-i18n="pay_ccp">CCP</span><span class="block text-xs text-slate-300 leading-relaxed" data-i18n="pay_ccp_desc">تحويل أو دفع على حساب بريد الجزائر</span></span>
+                <span><span class="block font-black text-lg" data-i18n="pay_ccp">CCP</span><span class="block text-sm text-slate-300 leading-relaxed" data-i18n="pay_ccp_desc">تحويل أو دفع على حساب بريد الجزائر</span></span>
             </div>
             <div class="custom-panel hover-card border rounded-2xl p-5 flex items-center gap-4">
                 <span class="w-12 h-12 shrink-0 rounded-2xl bg-emerald-500/15 text-emerald-400 border border-emerald-400/30 flex items-center justify-center text-xl"><i class="fa-solid fa-mobile-screen-button"></i></span>
-                <span><span class="block font-black text-lg" data-i18n="pay_baridi">بريدي موب</span><span class="block text-xs text-slate-300 leading-relaxed" data-i18n="pay_baridi_desc">ادفع من هاتفك عبر تطبيق بريدي موب</span></span>
+                <span><span class="block font-black text-lg" data-i18n="pay_baridi">بريدي موب</span><span class="block text-sm text-slate-300 leading-relaxed" data-i18n="pay_baridi_desc">ادفع من هاتفك عبر تطبيق بريدي موب</span></span>
             </div>
         </div>
-        <p class="text-xs text-slate-300 mt-6 max-w-xl mx-auto leading-relaxed" data-i18n="pay_note">اطلب تفاصيل الحساب عبر واتساب، وبعد الدفع أرسل لنا الوصل ليصلك مفتاح التفعيل.</p>
+        <p class="text-sm text-slate-300 mt-6 max-w-xl mx-auto leading-relaxed" data-i18n="pay_note">اطلب تفاصيل الحساب عبر واتساب، وبعد الدفع أرسل لنا الوصل ليصلك مفتاح التفعيل.</p>
         <a href="https://wa.me/213773696285" data-wa target="_blank" rel="noopener" class="mt-5 px-7 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-2xl transition text-sm inline-flex items-center gap-2.5 shadow-lg shadow-emerald-600/25">
             <i class="fa-brands fa-whatsapp text-lg"></i><span data-i18n="pay_btn">اطلب تفاصيل الدفع عبر واتساب</span>
         </a>
@@ -727,29 +723,29 @@
 
     <!-- AI Summary & Entity Facts -->
     <section id="about-ai" class="sec-card sec-narrow">
-        <div class="custom-panel border rounded-3xl p-6 sm:p-8 space-y-3 text-start">
-            <h2 class="text-xl sm:text-2xl font-black gold-text" data-i18n="ai_summary_title">نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP</h2>
-            <p id="aiSummaryText" class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="ai_summary_body">توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.5) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com.</p>
-        </div>
+        <details class="faq custom-panel border rounded-3xl p-5 sm:p-6 text-start">
+            <summary><h2 class="text-base sm:text-lg font-black gold-text" data-i18n="ai_summary_title">نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP</h2><i class="fa-solid fa-chevron-down"></i></summary>
+            <p id="aiSummaryText" class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="ai_summary_body">توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.6) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج لمدة سنة، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com.</p>
+        </details>
     </section>
 
     <!-- FAQ -->
     <section id="faq" class="scroll-target sec-card sec-slim">
         <h2 class="text-2xl sm:text-3xl font-black gold-text text-center mb-8" data-i18n="faq_title">أسئلة شائعة</h2>
         <div class="space-y-3">
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_1_q">هل أستطيع تجربة البرنامج قبل الاشتراك؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_1_a">نعم. اضغط «جرّب مجاناً»، أرسل بيانات محلك، وسيصلك مفتاح التفعيل عبر واتساب.</p></details>
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_2_q">على أي أجهزة يعمل البرنامج؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_2_a">على كمبيوتر Windows، وعلى الهاتف أو الطابلت بنظام أندرويد.</p></details>
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_3_q">هل بياناتي آمنة؟ ومن يستطيع رؤيتها؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_3_a">صاحب المحل فقط يستطيع رؤية بياناته، والربط يكون بحساب واحد لكل متجر لحماية خصوصية معلوماتك.</p></details>
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_4_q">ماذا لو تعطل جهازي أو أردت تغييره؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_4_a">يمكنك تصدير نسخة احتياطية من بياناتك واسترجاعها بسهولة على أي جهاز. وللمساعدة في نقل التفعيل تواصل معنا عبر واتساب.</p></details>
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_5_q">كيف أفعّل البرنامج؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_5_a">ثبّت البرنامج، وانسخ سريال جهازك من شاشة تسجيل الدخول، ثم أرسل طلب التفعيل ليصلك المفتاح.</p></details>
-            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_6_q">كيف أدفع؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-xs text-slate-300 leading-relaxed mt-3" data-i18n="faq_6_a">عبر CCP أو بريدي موب. تواصل معنا على واتساب لتحصل على تفاصيل الحساب، وبعد الدفع أرسل الوصل ليصلك مفتاح التفعيل.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_1_q">هل أستطيع تجربة البرنامج قبل الاشتراك؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_1_a">نعم. اضغط «جرّب مجاناً»، أرسل بيانات محلك، وسيصلك مفتاح التفعيل عبر واتساب.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_2_q">على أي أجهزة يعمل البرنامج؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_2_a">على كمبيوتر Windows، وعلى الهاتف أو الطابلت بنظام أندرويد.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_3_q">هل بياناتي آمنة؟ ومن يستطيع رؤيتها؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_3_a">صاحب المحل فقط يستطيع رؤية بياناته، والربط يكون بحساب واحد لكل متجر لحماية خصوصية معلوماتك.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_4_q">ماذا لو تعطل جهازي أو أردت تغييره؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_4_a">يمكنك تصدير نسخة احتياطية من بياناتك واسترجاعها بسهولة على أي جهاز. وللمساعدة في نقل التفعيل تواصل معنا عبر واتساب.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_5_q">كيف أفعّل البرنامج؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_5_a">ثبّت البرنامج، وانسخ سريال جهازك من شاشة تسجيل الدخول، ثم أرسل طلب التفعيل ليصلك المفتاح.</p></details>
+            <details class="faq custom-panel border rounded-2xl p-4"><summary><span data-i18n="faq_6_q">كيف أدفع؟</span><i class="fa-solid fa-chevron-down"></i></summary><p class="text-sm text-slate-300 leading-relaxed mt-3" data-i18n="faq_6_a">عبر CCP أو بريدي موب. تواصل معنا على واتساب لتحصل على تفاصيل الحساب، وبعد الدفع أرسل الوصل ليصلك مفتاح التفعيل.</p></details>
         </div>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="scroll-target sec-card sec-narrow text-center">
         <h2 class="text-2xl font-black gold-text inline-block" data-i18n="contact_title">اتصل بنا</h2>
-        <p class="text-xs text-slate-300 mt-2 mb-8" data-i18n="contact_subtitle">نرد على استفساراتك وطلبات التفعيل في أقرب وقت</p>
+        <p class="text-sm text-slate-300 mt-2 mb-8" data-i18n="contact_subtitle">نرد على استفساراتك وطلبات التفعيل في أقرب وقت</p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <a href="https://web.facebook.com/arbah.group" target="_blank" rel="noopener" class="custom-panel border border-amber-400/20 rounded-2xl p-5 flex items-center gap-4 hover:border-amber-400 hover:-translate-y-1 transition">
                 <span class="w-12 h-12 shrink-0 rounded-2xl bg-purple-500/20 text-amber-300 border border-amber-400/30 flex items-center justify-center text-xl"><i class="fa-brands fa-facebook"></i></span>
@@ -872,7 +868,7 @@
             ar: {
                 brand_name: "ARBAH GROUP", brand_sub: "تطبيقات حسب الطلب",
                 nav_activation: "طلب التفعيل", nav_whatsapp: "واتساب",
-                hero_badge: "الإصدار 5.0.5 متوفر الآن", hero_new: "جديد", cur: "د.ج",
+                hero_badge: "الإصدار 5.0.6 متوفر الآن", hero_new: "جديد", cur: "د.ج",
                 theme_aria: "تبديل المظهر", motion_aria: "تفعيل الحركات",
                 err_phone: "أدخل رقم هاتف جزائري صحيحاً، مثال: 0555 12 34 56",
                 form_plan: "الخطة المختارة:", cart_empty: "الفاتورة فارغة، أضف منتجاً",
@@ -890,7 +886,7 @@
                 prod_pc_title: "أرباح للكمبيوتر", prod_pc_desc: "برنامج محاسبة ومخزون لنظام Windows، مع طباعة فورية للفواتير والباركود.",
                 prod_phone_title: "أرباح للهاتف", prod_phone_desc: "نسخة الأندرويد من برنامج المحاسبة، للعمل من الهاتف أو الطابلت.",
                 rib_text: "أوقف سرقة السلع واختلاس الأموال مع النظام الجديد", sec_title: "أوقف السرقة والاختلاس في محلك", sec_desc: "البرنامج يوفّر الأمان لأموال التاجر: كل عملية تُسجَّل باسم من قام بها، ولكل مستخدم صلاحياته، والصندوق يُغلق بوردية، والمخزون يُجرد، فتعرف أين ذهب كل دينار.", sec_1: "سجل العمليات باسم المستخدم", sec_2: "صلاحيات لكل مستخدم", sec_3: "إغلاق الصندوق وجرد المخزون", prod_group_title: "اطلب عدة هواتف أو حواسيب", prod_group_desc: "تملك أكثر من محل أو تحتاج عدة أجهزة؟ أرسل لنا عدد الأجهزة ونوع نشاطك ونجهّز لك عرضاً خاصاً.", btn_group_order: "اطلب عبر واتساب", prod_platform_title: "منصة رواد الأعمال", prod_platform_desc: "تابع سجل مبيعات محلك وعملياته من هاتفك، في أي وقت ومن أي مكان.",
-                btn_learn_more: "اعرف المزيد", btn_download_pc: "تحميل البرنامج للكمبيوتر (EXE)", btn_download_apk: "تحميل نسخة الهاتف (APK)", badge_new: "جديد",
+                btn_learn_more: "اعرف المزيد", btn_download_pc: "نسخة الحاسوب من ميكروسوفت ستور", btn_download_apk: "نسخة الهاتف من غوغل بلاي", badge_new: "جديد",
                 guide_back: "السابق", guide_next: "التالي", guide_step: "الخطوة", guide_of: "من", guide_close: "اشترك بميزة رواد الأعمال",
                 guide_reports: {"title": "اشترك بمنصة رواد الأعمال واستفد من مزاياها", "desc": "تابع سجل المبيعات والعمليات داخل محلك من هاتفك، في أي وقت ومن أي مكان.", "steps": ["يتزامن تطبيق الهاتف تلقائياً مع برنامج المحاسبة ليعرض لك سجل العمليات داخل المحل. لا يمكن رؤية بياناتك إلا صاحب المحل، والربط مرتبط بحساب واحد فقط مع المتجر لضمان خصوصية المعلومات وحمايتها."]},
                 dl_soon: "رابط التحميل غير متوفر بعد، تواصل معنا عبر واتساب.",
@@ -902,9 +898,9 @@
                 pricing_title: "اشتراكات برنامج أرباح للمحاسبة", pricing_subtitle: "اختر الخطة المناسبة لنشاطك التجاري",
                 plan_1_name: "شهر واحد", plan_2_name: "3 أشهر", plan_3_name: "6 أشهر", plan_4_name: "سنة كاملة",
                 offers_title: "باقات وعروض التطبيقات", offers_subtitle: "اختر ما يناسب محلك: حاسوب، هاتف، أو الاثنين معاً",
-                offer_1_name: "تطبيق الحاسوب + تطبيق الهاتف", offer_1_desc: "تطبيق حاسوب للبيع والتسيير مع تطبيق هاتف لمراقبة العمال والتقارير", offer_1_term: "تفعيل لمدة سنة",
+                offer_1_name: "تطبيق الحاسوب + تطبيق الهاتف", offer_1_desc: "تطبيق حاسوب للبيع والتسيير مع تطبيق هاتف لمراقبة العمال والتقارير", offer_1_term: "تفعيل لمدة سنة", offer_popular: "الأكثر طلباً",
                 offer_2_name: "تطبيق الحاسوب مدى الحياة", offer_2_desc: "تطبيق حاسوب للبيع والتسيير، مفعّل مدى الحياة", offer_2_term: "تفعيل مدى الحياة",
-                offer_3_name: "تطبيق الهاتف للبيع والتسيير", offer_3_desc: "تطبيق هاتف للبيع وتسيير التجارة بكل أنواعها",
+                offer_3_name: "تطبيق الهاتف للبيع والتسيير", offer_3_term: "تفعيل لمدة سنة", offer_3_desc: "تطبيق هاتف للبيع وتسيير التجارة بكل أنواعها",
                 offer_4_name: "مجموعة حواسيب أو هواتف", offer_4_desc: "لعدة أجهزة: تواصل معنا لطلب الخدمة مع ذكر عدد الأجهزة ونوع التجارة", offer_4_price: "السعر حسب الطلب", offer_4_btn: "تواصل معنا عبر واتساب",
                 offer_4_msg: "السلام عليكم، أريد طلب خدمة لمجموعة أجهزة (حواسيب أو هواتف) من برنامج أرباح ARBAH:\n- عدد الأجهزة: \n- نوع التجارة: ",
                 per_month: "/ شهر", best_badge: "الأكثر توفيراً: وفّر 4600 د.ج",
@@ -925,8 +921,6 @@
                 cart_checkout: "إتمام وطباعة الفاتورة صامتاً ↗", cart_printed: "✓ تم طباعة الفاتورة بنجاح!",
                 page_title: "ARBAH GROUP - برامج المحاسبة وإدارة المبيعات والمخزون في الجزائر",
                 page_desc: "ARBAH GROUP: برامج محاسبة وإدارة مبيعات ومخزون للكمبيوتر والهاتف في الجزائر، مع طباعة الفواتير والباركود ومتابعة الديون والأرباح والصلاحيات.",
-                dl_warn_title: "تحميل آمن من موقعنا الرسمي",
-                dl_warn_desc: "قد يعرض Windows أو Google Play Protect تنبيهاً عند التثبيت لأن البرنامج جديد وغير موقّع رقمياً بعد، وهذا لا يعني أنه ضار. حمّله من هذه الصفحة فقط. في Windows اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال»، وفي الأندرويد اسمح بالتثبيت من المتصفح ثم اختر «تثبيت على أي حال».",
                 contact_title: "اتصل بنا", contact_subtitle: "نرد على استفساراتك وطلبات التفعيل في أقرب وقت",
                 contact_fb: "صفحتنا على فيسبوك", contact_email: "البريد الإلكتروني", contact_phone: "الهاتف / واتساب",
                 ph_store: "مثال: متجر السعادة للملابس",
@@ -937,12 +931,12 @@
                 form_submit: "إرسال الطلب (OK)", form_cancel: "إلغاء",
                 success_title: "شكرا لك", success_desc: "فتحنا لك واتساب برسالة جاهزة. اضغط «إرسال» هناك لإتمام طلبك، وسيرد عليك فريقنا التقني في أقرب وقت.", success_btn: "حسناً",
                 ai_summary_title: "نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP",
-                ai_summary_body: "توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.5) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com."
+                ai_summary_body: "توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح (ARBAH POS - الإصدار 5.0.6) لتسيير التجارة والمحاسبة وإدارة المبيعات والمخزون في الجزائر لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، البقالة والمواد الغذائية، ومواد البناء. يعمل النظام على كمبيوتر Windows وعلى الهاتف والتابلت بنظام أندرويد، ويدعم الطباعة الصامتة الفورية للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب صافي الأرباح، ومتابعة ديون الزبائن والموردين، وإغلاق الصندوق، وسجل العمليات، وصلاحيات المستخدمين، والنسخ الاحتياطي واسترجاع البيانات، مع ربط الترخيص بسريال الجهاز وبصمة العتاد. تشمل الباقات المعروضة: تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج لمدة سنة، تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، بالإضافة إلى عروض المجموعات لعدة أجهزة حسب الطلب، مع إمكانية التجربة المجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com."
             },
             fr: {
                 brand_name: "ARBAH GROUP", brand_sub: "Applications sur mesure",
                 nav_activation: "Demander Activation", nav_whatsapp: "WhatsApp",
-                hero_badge: "Version 5.0.5 disponible maintenant", hero_new: "Nouveau", cur: "DA",
+                hero_badge: "Version 5.0.6 disponible maintenant", hero_new: "Nouveau", cur: "DA",
                 theme_aria: "Changer de thème", motion_aria: "Activer les animations",
                 err_phone: "Entrez un numéro algérien valide, ex. : 0555 12 34 56",
                 form_plan: "Offre choisie :", cart_empty: "Facture vide, ajoutez un produit",
@@ -960,7 +954,7 @@
                 prod_pc_title: "Arbah pour PC", prod_pc_desc: "Logiciel de comptabilité et de stock pour Windows, avec impression instantanée des factures et des codes-barres.",
                 prod_phone_title: "Arbah pour mobile", prod_phone_desc: "Version Android du logiciel de comptabilité, pour travailler depuis un téléphone ou une tablette.",
                 rib_text: "Stoppez le vol de marchandises et le détournement d'argent avec le nouveau système", sec_title: "Mettez fin aux vols et détournements dans votre magasin", sec_desc: "Le logiciel protège l'argent du commerçant : chaque opération est enregistrée au nom de son auteur, chaque utilisateur a ses permissions, la caisse se clôture par service et le stock s'inventorie, pour savoir où va chaque dinar.", sec_1: "Journal des opérations par utilisateur", sec_2: "Permissions par utilisateur", sec_3: "Clôture de caisse et inventaire", prod_group_title: "Commandez plusieurs téléphones ou PC", prod_group_desc: "Plusieurs magasins ou plusieurs appareils ? Envoyez-nous le nombre d'appareils et votre activité, nous préparons une offre sur mesure.", btn_group_order: "Commander sur WhatsApp", prod_platform_title: "Plateforme Entrepreneurs", prod_platform_desc: "Suivez les ventes et les opérations de votre magasin depuis votre téléphone, où que vous soyez.",
-                btn_learn_more: "En savoir plus", btn_download_pc: "Télécharger pour PC (EXE)", btn_download_apk: "Télécharger pour mobile (APK)", badge_new: "Nouveau",
+                btn_learn_more: "En savoir plus", btn_download_pc: "Version PC sur Microsoft Store", btn_download_apk: "Version mobile sur Google Play", badge_new: "Nouveau",
                 guide_back: "Précédent", guide_next: "Suivant", guide_step: "Étape", guide_of: "sur", guide_close: "S'abonner à la fonctionnalité Entrepreneurs",
                 guide_reports: {"title": "Abonnez-vous à la plateforme Entrepreneurs", "desc": "Suivez les ventes et les opérations de votre magasin depuis votre téléphone, où que vous soyez.", "steps": ["L'application mobile se synchronise automatiquement avec le logiciel de comptabilité pour afficher le journal des opérations du magasin. Seul le propriétaire peut consulter les données. La connexion est liée à un compte lié uniquement à votre magasin, pour protéger vos informations."]},
                 dl_soon: "Lien de téléchargement bientôt disponible, contactez-nous sur WhatsApp.",
@@ -972,9 +966,9 @@
                 pricing_title: "Abonnements du logiciel de comptabilité Arbah", pricing_subtitle: "Choisissez le plan adapté à votre activité commerciale",
                 plan_1_name: "1 Mois", plan_2_name: "3 Mois", plan_3_name: "6 Mois", plan_4_name: "1 An",
                 offers_title: "Packs et offres des applications", offers_subtitle: "Choisissez ce qui convient à votre commerce : PC, téléphone ou les deux",
-                offer_1_name: "Application PC + application mobile", offer_1_desc: "Application PC de vente et gestion avec une application mobile pour surveiller les employés et consulter les rapports", offer_1_term: "Activation 1 an",
+                offer_1_name: "Application PC + application mobile", offer_1_desc: "Application PC de vente et gestion avec une application mobile pour surveiller les employés et consulter les rapports", offer_1_term: "Activation 1 an", offer_popular: "Le plus demandé",
                 offer_2_name: "Application PC à vie", offer_2_desc: "Application PC de vente et gestion, activée à vie", offer_2_term: "Activation à vie",
-                offer_3_name: "Application mobile de vente et gestion", offer_3_desc: "Application mobile de vente et de gestion pour tous types de commerce",
+                offer_3_name: "Application mobile de vente et gestion", offer_3_term: "Activation 1 an", offer_3_desc: "Application mobile de vente et de gestion pour tous types de commerce",
                 offer_4_name: "Plusieurs PC ou téléphones", offer_4_desc: "Pour plusieurs appareils : contactez-nous en précisant le nombre d'appareils et le type de commerce", offer_4_price: "Prix sur demande", offer_4_btn: "Contactez-nous sur WhatsApp",
                 per_month: "/ mois", best_badge: "Meilleure économie : gagnez 4600 DA",
                 incl_title: "Chaque abonnement inclut :", incl_1: "Impression des factures et codes-barres", incl_2: "Rapports de profits et suivi des dettes", incl_3: "Sauvegarde et restauration des données", incl_4: "Support technique via WhatsApp",
@@ -994,8 +988,6 @@
                 cart_checkout: "Valider et imprimer silencieusement ↗", cart_printed: "✓ Facture imprimée avec succès !",
                 page_title: "ARBAH GROUP - Logiciels de comptabilité, ventes et stock en Algérie",
                 page_desc: "ARBAH GROUP : logiciels de comptabilité, de ventes et de stock pour PC et mobile en Algérie, avec impression des factures et codes-barres et suivi des dettes et profits.",
-                dl_warn_title: "Téléchargement sûr depuis notre site officiel",
-                dl_warn_desc: "Windows ou Google Play Protect peut afficher un avertissement à l'installation, car l'application est récente et pas encore signée numériquement ; cela ne signifie pas qu'elle est dangereuse. Téléchargez-la uniquement depuis cette page. Sous Windows, cliquez sur « Informations complémentaires » puis « Exécuter quand même » ; sous Android, autorisez l'installation depuis le navigateur puis choisissez « Installer quand même ».",
                 contact_title: "Contactez-nous", contact_subtitle: "Nous répondons à vos questions et demandes d'activation dans les meilleurs délais",
                 contact_fb: "Notre page Facebook", contact_email: "E-mail", contact_phone: "Téléphone / WhatsApp",
                 ph_store: "Ex : Boutique Al Saada Vêtements",
@@ -1006,12 +998,12 @@
                 form_submit: "Envoyer (OK)", form_cancel: "Annuler",
                 success_title: "Merci", success_desc: "WhatsApp s'est ouvert avec un message prêt. Appuyez sur « Envoyer » pour finaliser votre demande ; notre équipe technique vous répondra rapidement.", success_btn: "D'accord",
                 ai_summary_title: "Aperçu complet du logiciel ARBAH et d'ARBAH GROUP",
-                ai_summary_body: "ARBAH GROUP propose le logiciel ARBAH (ARBAH POS - version 5.0.5) de gestion commerciale, de comptabilité, de ventes et de stock en Algérie pour divers commerces : téléphones et accessoires, réparation, restaurants et cafés, hôtels, vêtements, épicerie et alimentation, et matériaux de construction. Il fonctionne sous Windows sur PC et sur Android (téléphone et tablette), avec impression thermique silencieuse (80mm/58mm), factures A4 et codes-barres, calcul des bénéfices nets, suivi des dettes clients/fournisseurs, clôture de caisse, journal des opérations, permissions utilisateurs, sauvegarde/restauration et liaison à l'empreinte matérielle. Offres : application mobile vente et gestion à 3000 DA, application PC + mobile 1 an à 5000 DA, application PC à vie à 12000 DA, ainsi que des offres multi-appareils sur demande, avec essai gratuit, paiement par CCP ou BaridiMob et contact sur WhatsApp +213773696285 ou e-mail arbahcom.here@gmail.com."
+                ai_summary_body: "ARBAH GROUP propose le logiciel ARBAH (ARBAH POS - version 5.0.6) de gestion commerciale, de comptabilité, de ventes et de stock en Algérie pour divers commerces : téléphones et accessoires, réparation, restaurants et cafés, hôtels, vêtements, épicerie et alimentation, et matériaux de construction. Il fonctionne sous Windows sur PC et sur Android (téléphone et tablette), avec impression thermique silencieuse (80mm/58mm), factures A4 et codes-barres, calcul des bénéfices nets, suivi des dettes clients/fournisseurs, clôture de caisse, journal des opérations, permissions utilisateurs, sauvegarde/restauration et liaison à l'empreinte matérielle. Offres : application mobile vente et gestion 1 an à 3000 DA, application PC + mobile 1 an à 5000 DA, application PC à vie à 12000 DA, ainsi que des offres multi-appareils sur demande, avec essai gratuit, paiement par CCP ou BaridiMob et contact sur WhatsApp +213773696285 ou e-mail arbahcom.here@gmail.com."
             },
             en: {
                 brand_name: "ARBAH GROUP", brand_sub: "Custom Applications",
                 nav_activation: "Request Activation", nav_whatsapp: "WhatsApp",
-                hero_badge: "Version 5.0.5 is now available", hero_new: "New", cur: "DZD",
+                hero_badge: "Version 5.0.6 is now available", hero_new: "New", cur: "DZD",
                 theme_aria: "Toggle theme", motion_aria: "Enable animations",
                 err_phone: "Enter a valid Algerian phone number, e.g. 0555 12 34 56",
                 form_plan: "Selected plan:", cart_empty: "Invoice is empty, add a product",
@@ -1029,7 +1021,7 @@
                 prod_pc_title: "Arbah for PC", prod_pc_desc: "Accounting and inventory software for Windows, with instant invoice and barcode printing.",
                 prod_phone_title: "Arbah for Mobile", prod_phone_desc: "The Android version of the accounting software, for working from a phone or tablet.",
                 rib_text: "Stop stock theft and cash embezzlement with the new system", sec_title: "Stop theft and embezzlement in your shop", sec_desc: "The software protects the merchant's money: every operation is logged under the user who made it, each user has their own permissions, the cash register closes per shift and stock is counted, so you know where every dinar went.", sec_1: "Operation log by user", sec_2: "Permissions per user", sec_3: "Cash closing and stock count", prod_group_title: "Order several phones or computers", prod_group_desc: "Several stores or devices? Send us the number of devices and your business type and we'll prepare a custom offer.", btn_group_order: "Order on WhatsApp", prod_platform_title: "Entrepreneurs Platform", prod_platform_desc: "Follow your store's sales and operations from your phone, anytime and anywhere.",
-                btn_learn_more: "Learn more", btn_download_pc: "Download for PC (EXE)", btn_download_apk: "Download Mobile Version (APK)", badge_new: "New",
+                btn_learn_more: "Learn more", btn_download_pc: "PC version on Microsoft Store", btn_download_apk: "Mobile version on Google Play", badge_new: "New",
                 guide_back: "Back", guide_next: "Next", guide_step: "Step", guide_of: "of", guide_close: "Subscribe to Entrepreneurs Feature",
                 guide_reports: {"title": "Subscribe to Entrepreneurs Platform", "desc": "Follow your store's sales and operations log from your phone, anytime and anywhere.", "steps": ["The mobile app automatically synchronizes with the accounting software to display the store's operations log. Only the store owner can view the data. Access is linked to one account for each store to keep your information private and protected."]},
                 dl_soon: "Download link not available yet, contact us on WhatsApp.",
@@ -1041,9 +1033,9 @@
                 pricing_title: "Arbah Accounting Subscription Plans", pricing_subtitle: "Choose the right plan for your commercial business",
                 plan_1_name: "1 Month", plan_2_name: "3 Months", plan_3_name: "6 Months", plan_4_name: "1 Year",
                 offers_title: "App Packages & Offers", offers_subtitle: "Choose what fits your shop: PC, phone, or both",
-                offer_1_name: "PC app + mobile app", offer_1_desc: "PC app for sales and management, plus a mobile app to monitor workers and view reports", offer_1_term: "1-year activation",
+                offer_1_name: "PC app + mobile app", offer_1_desc: "PC app for sales and management, plus a mobile app to monitor workers and view reports", offer_1_term: "1-year activation", offer_popular: "Most popular",
                 offer_2_name: "Lifetime PC app", offer_2_desc: "PC app for sales and management, activated for life", offer_2_term: "Lifetime activation",
-                offer_3_name: "Mobile app for sales & management", offer_3_desc: "Mobile app for sales and managing any type of business",
+                offer_3_name: "Mobile app for sales & management", offer_3_term: "1-year activation", offer_3_desc: "Mobile app for sales and managing any type of business",
                 offer_4_name: "Multiple PCs or phones", offer_4_desc: "For several devices: contact us with the number of devices and your type of business", offer_4_price: "Price on request", offer_4_btn: "Contact us on WhatsApp",
                 per_month: "/ month", best_badge: "Best value: save 4600 DZD",
                 incl_title: "Every plan includes:", incl_1: "Invoice and barcode printing", incl_2: "Profit reports and debt tracking", incl_3: "Data backup and restore", incl_4: "Technical support via WhatsApp",
@@ -1063,8 +1055,6 @@
                 cart_checkout: "Complete & Print Silently ↗", cart_printed: "✓ Invoice printed successfully!",
                 page_title: "ARBAH GROUP - Accounting, Sales & Inventory Software in Algeria",
                 page_desc: "ARBAH GROUP: accounting, sales and inventory software for PC and mobile in Algeria, with invoice and barcode printing and debt and profit tracking.",
-                dl_warn_title: "Safe download from our official site",
-                dl_warn_desc: "Windows or Google Play Protect may show a warning during installation because the app is new and not digitally signed yet; this doesn't mean it is harmful. Download it from this page only. On Windows, click “More info” then “Run anyway”; on Android, allow installation from your browser, then choose “Install anyway”.",
                 contact_title: "Contact us", contact_subtitle: "We reply to questions and activation requests as soon as possible",
                 contact_fb: "Our Facebook page", contact_email: "Email", contact_phone: "Phone / WhatsApp",
                 ph_store: "e.g. Al Saada Clothing Store",
@@ -1075,7 +1065,7 @@
                 form_submit: "Send Request (OK)", form_cancel: "Cancel",
                 success_title: "Thank You", success_desc: "WhatsApp opened with a ready message. Press “Send” there to complete your request; our technical team will reply shortly.", success_btn: "OK",
                 ai_summary_title: "Complete Overview of ARBAH Software & ARBAH GROUP",
-                ai_summary_body: "ARBAH GROUP provides ARBAH (ARBAH POS - version 5.0.5) business management, accounting, sales, and inventory software in Algeria for businesses including phones and accessories, repair, restaurants and cafés, hotels, clothing, grocery and food, and building materials. It runs on Windows PCs and Android phones or tablets, supporting instant silent printing for thermal receipts (80mm/58mm), A4 invoices, and barcode labels, net profit calculation, customer/supplier debt tracking, cash closing, operation logs, user permissions, backup/restore, and hardware fingerprint licensing. Offers include mobile sales and management app at 3000 DZD, PC + mobile app for 1 year at 5000 DZD, lifetime PC app at 12000 DZD, plus custom multi-device offers, with a free trial, payment via CCP or BaridiMob, and support via WhatsApp +213773696285 or email arbahcom.here@gmail.com."
+                ai_summary_body: "ARBAH GROUP provides ARBAH (ARBAH POS - version 5.0.6) business management, accounting, sales, and inventory software in Algeria for businesses including phones and accessories, repair, restaurants and cafés, hotels, clothing, grocery and food, and building materials. It runs on Windows PCs and Android phones or tablets, supporting instant silent printing for thermal receipts (80mm/58mm), A4 invoices, and barcode labels, net profit calculation, customer/supplier debt tracking, cash closing, operation logs, user permissions, backup/restore, and hardware fingerprint licensing. Offers include mobile sales and management app for 1 year at 3000 DZD, PC + mobile app for 1 year at 5000 DZD, lifetime PC app at 12000 DZD, plus custom multi-device offers, with a free trial, payment via CCP or BaridiMob, and support via WhatsApp +213773696285 or email arbahcom.here@gmail.com."
             }
         };
 
@@ -1166,6 +1156,7 @@
         function closeActivationModal() { hideModal('activationModal'); }
 
         function contactGroupOffer() {
+            bumpTrust();
             window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(translations.ar.offer_4_msg), '_blank', 'noopener');
         }
 
@@ -1194,6 +1185,7 @@
                 '- السريال العتادي: ' + (serial || 'غير مدخل')
             ];
             if (selectedPlan) lines.push('- الخطة: ' + translations.ar[selectedPlan]);
+            bumpTrust();
             window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
             closeActivationModal();
             document.getElementById('activationForm').reset();
@@ -1201,20 +1193,43 @@
         }
         function closeSuccessModal() { hideModal('successModal'); }
 
-        /* Trust counter */
-        const TRUSTED_TOTAL = 238;
+        /* Trust counter: 238 + every click on download / WhatsApp, shared via a free counter API */
+        const TRUSTED_BASE = 238;
+        const TRUST_API = 'https://abacus.jasoncameron.dev';
+        const TRUST_KEY = 'arbah-group/trust-clicks';
+        let TRUSTED_TOTAL = TRUSTED_BASE;
         const trustedCount = document.getElementById('trustedCount');
         const trustCounter = document.getElementById('trustCounter');
-        let trustAnimationStarted = false;
+        let trustAnimationStarted = false, trustAnimationDone = false;
+        function showTrustedTotal(pulse) {
+            if (!trustAnimationDone) return;
+            trustedCount.textContent = String(TRUSTED_TOTAL);
+            if (pulse && !noMotion()) trustedCount.animate([{ transform: 'scale(1.25)' }, { transform: 'none' }], { duration: 400, easing: 'ease-out' });
+        }
+        function setTrustedClicks(v, pulse) {
+            const n = Number(v);
+            if (!Number.isFinite(n) || n < 0) return;
+            TRUSTED_TOTAL = TRUSTED_BASE + Math.floor(n);
+            showTrustedTotal(pulse);
+        }
+        fetch(TRUST_API + '/get/' + TRUST_KEY).then(r => r.ok ? r.json() : null).then(d => d && setTrustedClicks(d.value)).catch(() => {});
+        function bumpTrust() {
+            TRUSTED_TOTAL++; showTrustedTotal(true);
+            fetch(TRUST_API + '/hit/' + TRUST_KEY, { keepalive: true }).then(r => r.ok ? r.json() : null).then(d => d && setTrustedClicks(d.value)).catch(() => {});
+        }
+        document.addEventListener('click', e => {
+            const a = e.target.closest && e.target.closest('a[href]');
+            if (a && /wa\.me\/|apps\.microsoft\.com\/|play\.google\.com\//.test(a.href)) bumpTrust();
+        });
         function animateTrustedCount() {
             if (trustAnimationStarted) return;
             trustAnimationStarted = true;
-            if (noMotion()) { trustedCount.textContent = String(TRUSTED_TOTAL); return; }
+            if (noMotion()) { trustAnimationDone = true; showTrustedTotal(); return; }
             const duration = 1200, startTime = performance.now();
             function updateCount(now) {
                 const p = Math.min((now - startTime) / duration, 1);
                 trustedCount.textContent = Math.floor((1 - Math.pow(1 - p, 3)) * TRUSTED_TOTAL).toLocaleString('en-US');
-                if (p < 1) requestAnimationFrame(updateCount); else trustedCount.textContent = String(TRUSTED_TOTAL);
+                if (p < 1) requestAnimationFrame(updateCount); else { trustAnimationDone = true; showTrustedTotal(); }
             }
             requestAnimationFrame(updateCount);
         }
