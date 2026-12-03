@@ -28,19 +28,101 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "ARBAH GROUP",
-      "url": "https://arbah-group.com/",
-      "logo": "https://arbah-group.com/icon.png",
-      "sameAs": [
-        "https://web.facebook.com/arbah.group"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+213773696285",
-        "email": "arbahcom.here@gmail.com",
-        "contactType": "customer support"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://arbah-group.com/#organization",
+          "name": "ARBAH GROUP",
+          "alternateName": "شركة أرباح",
+          "url": "https://arbah-group.com/",
+          "logo": "https://arbah-group.com/icon.png",
+          "email": "arbahcom.here@gmail.com",
+          "telephone": "+213773696285",
+          "areaServed": "DZ",
+          "sameAs": [
+            "https://web.facebook.com/arbah.group"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+213773696285",
+            "email": "arbahcom.here@gmail.com",
+            "contactType": "customer support"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://arbah-group.com/#software",
+          "name": "برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون",
+          "softwareVersion": "5.0.5",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Windows, Android",
+          "provider": {
+            "@id": "https://arbah-group.com/#organization"
+          },
+          "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "DZD",
+            "lowPrice": "3000",
+            "highPrice": "12000",
+            "offerCount": "3"
+          },
+          "description": "برنامج محاسبة ومبيعات ومخزون للكمبيوتر والهاتف، يدعم طباعة الفواتير والباركود والطباعة الحرارية الصامتة ومتابعة الديون والأرباح وتأمين العمليات والصندوق."
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://arbah-group.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "هل أستطيع تجربة البرنامج قبل الاشتراك؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "نعم. اضغط «جرّب مجاناً»، أرسل بيانات محلك، وسيصلك مفتاح التفعيل عبر واتساب."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "على أي أجهزة يعمل البرنامج؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "على كمبيوتر Windows، وعلى الهاتف أو الطابلت بنظام أندرويد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هل بياناتي آمنة؟ ومن يستطيع رؤيتها؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "صاحب المحل فقط يستطيع رؤية بياناته، والربط يكون بحساب واحد لكل متجر لحماية خصوصية معلوماتك."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ماذا لو تعطل جهازي أو أردت تغييره؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "يمكنك تصدير نسخة احتياطية من بياناتك واسترجاعها بسهولة على أي جهاز. وللمساعدة في نقل التفعيل تواصل معنا عبر واتساب."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كيف أفعّل البرنامج؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ثبّت البرنامج، وانسخ سريال جهازك من شاشة تسجيل الدخول، ثم أرسل طلب التفعيل ليصلك المفتاح."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "كيف أدفع؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "عبر CCP أو بريدي موب. تواصل معنا على واتساب لتحصل على تفاصيل الحساب، وبعد الدفع أرسل الوصل ليصلك مفتاح التفعيل."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
     <meta name="twitter:card" content="summary">
@@ -466,7 +548,6 @@
                 <span class="custom-panel border rounded-full px-3.5 py-1.5">🏪 <span data-i18n="biz_8">وأي نشاط تجاري آخر</span></span>
             </div>
         </div>
-        <!-- مكان آراء الزبائن: أضف هنا 3 بطاقات بآراء حقيقية (اسم المحل + المدينة + جملة قصيرة) -->
     </section>
 
     <!-- POS demo -->
@@ -624,11 +705,18 @@
                 <span><span class="block font-black text-lg" data-i18n="pay_baridi">بريدي موب</span><span class="block text-xs text-slate-300 leading-relaxed" data-i18n="pay_baridi_desc">ادفع من هاتفك عبر تطبيق بريدي موب</span></span>
             </div>
         </div>
-        <!-- يمكنك هنا إضافة رقم حساب CCP أو RIP -->
         <p class="text-xs text-slate-300 mt-6 max-w-xl mx-auto leading-relaxed" data-i18n="pay_note">اطلب تفاصيل الحساب عبر واتساب، وبعد الدفع أرسل لنا الوصل ليصلك مفتاح التفعيل.</p>
         <a href="https://wa.me/213773696285" data-wa target="_blank" rel="noopener" class="mt-5 px-7 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-2xl transition text-sm inline-flex items-center gap-2.5 shadow-lg shadow-emerald-600/25">
             <i class="fa-brands fa-whatsapp text-lg"></i><span data-i18n="pay_btn">اطلب تفاصيل الدفع عبر واتساب</span>
         </a>
+    </section>
+
+    <!-- AI Summary & Entity Facts -->
+    <section id="about-ai" class="sec-card sec-narrow">
+        <div class="custom-panel border rounded-3xl p-6 sm:p-8 space-y-3 text-start">
+            <h2 class="text-xl sm:text-2xl font-black gold-text" data-i18n="ai_summary_title">نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP</h2>
+            <p id="aiSummaryText" class="text-xs sm:text-sm text-slate-300 leading-relaxed" data-i18n="ai_summary_body">توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (الإصدار 5.0.5) لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، المواد الغذائية، ومواد البناء. يعمل البرنامج على نظام Windows للكمبيوتر وعلى أندرويد للهاتف والتابلت، ويدعم الطباعة الصامتة للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب الأرباح، ومتابعة الديون، والنسخ الاحتياطي، وسجل العمليات والصلاحيات. تشمل الباقات المعروضة: تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، بالإضافة إلى عروض المجموعات حسب الطلب، مع تجربة مجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com.</p>
+        </div>
     </section>
 
     <!-- FAQ -->
@@ -833,7 +921,9 @@
                 form_store: "اسم المتجر / المحل *:", form_phone: "رقم الهاتف *:", form_email: "البريد الإلكتروني:",
                 form_serial: "سريال الجهاز (اختياري):", form_serial_note: "تجده داخل التطبيق في واجهة تسجيل الدخول.",
                 form_submit: "إرسال الطلب (OK)", form_cancel: "إلغاء",
-                success_title: "شكرا لك", success_desc: "فتحنا لك واتساب برسالة جاهزة. اضغط «إرسال» هناك لإتمام طلبك، وسيرد عليك فريقنا التقني في أقرب وقت.", success_btn: "حسناً"
+                success_title: "شكرا لك", success_desc: "فتحنا لك واتساب برسالة جاهزة. اضغط «إرسال» هناك لإتمام طلبك، وسيرد عليك فريقنا التقني في أقرب وقت.", success_btn: "حسناً",
+                ai_summary_title: "نبذة شاملة عن برنامج أرباح وشركة ARBAH GROUP",
+                ai_summary_body: "توفّر شركة ARBAH GROUP (أرباح) برنامج أرباح للمحاسبة وإدارة المبيعات والمخزون (الإصدار 5.0.5) لمختلف الأنشطة التجارية مثل الهواتف والإكسسوارات، الصيانة، المطاعم والمقاهي، الفنادق، الملابس، المواد الغذائية، ومواد البناء. يعمل البرنامج على نظام Windows للكمبيوتر وعلى أندرويد للهاتف والتابلت، ويدعم الطباعة الصامتة للوصلات الحرارية (80mm/58mm) وفواتير A4 وملصقات الباركود، وحساب الأرباح، ومتابعة الديون، والنسخ الاحتياطي، وسجل العمليات والصلاحيات. تشمل الباقات المعروضة: تطبيق الحاسوب + تطبيق الهاتف لمدة سنة بـ 5000 د.ج، تطبيق الحاسوب مدى الحياة بـ 12000 د.ج، تطبيق الهاتف للبيع والتسيير بـ 3000 د.ج، بالإضافة إلى عروض المجموعات حسب الطلب، مع تجربة مجانية والدفع عبر CCP أو بريدي موب والتواصل عبر واتساب +213773696285 أو البريد arbahcom.here@gmail.com."
             },
             fr: {
                 brand_name: "ARBAH GROUP", brand_sub: "Applications sur mesure",
@@ -900,7 +990,9 @@
                 form_store: "Nom du magasin / boutique *:", form_phone: "Numéro de téléphone *:", form_email: "E-mail:",
                 form_serial: "Numéro de série de l'appareil (optionnel):", form_serial_note: "Trouvé dans l'application sur l'écran de connexion.",
                 form_submit: "Envoyer (OK)", form_cancel: "Annuler",
-                success_title: "Merci", success_desc: "WhatsApp s'est ouvert avec un message prêt. Appuyez sur « Envoyer » pour finaliser votre demande ; notre équipe technique vous répondra rapidement.", success_btn: "D'accord"
+                success_title: "Merci", success_desc: "WhatsApp s'est ouvert avec un message prêt. Appuyez sur « Envoyer » pour finaliser votre demande ; notre équipe technique vous répondra rapidement.", success_btn: "D'accord",
+                ai_summary_title: "Aperçu complet du logiciel ARBAH et d'ARBAH GROUP",
+                ai_summary_body: "ARBAH GROUP propose le logiciel ARBAH de comptabilité, de ventes et de gestion de stock (version 5.0.5) pour divers commerces : téléphones et accessoires, réparation, restaurants et cafés, hôtels, vêtements, alimentation et matériaux de construction. Il fonctionne sous Windows sur PC et sur Android (téléphone et tablette), avec impression thermique silencieuse (80mm/58mm), factures A4 et codes-barres, calcul des bénéfices, suivi des dettes, sauvegarde, journal des opérations et permissions. Offres : application PC + mobile 1 an à 5000 DA, application PC à vie à 12000 DA, application mobile vente et gestion à 3000 DA, ainsi que des offres multi-appareils sur demande, avec essai gratuit, paiement par CCP ou BaridiMob et contact sur WhatsApp +213773696285 ou e-mail arbahcom.here@gmail.com."
             },
             en: {
                 brand_name: "ARBAH GROUP", brand_sub: "Custom Applications",
@@ -967,7 +1059,9 @@
                 form_store: "Store / Shop Name *:", form_phone: "Phone Number *:", form_email: "Email:",
                 form_serial: "Device Serial (Optional):", form_serial_note: "Found inside the app on the login screen.",
                 form_submit: "Send Request (OK)", form_cancel: "Cancel",
-                success_title: "Thank You", success_desc: "WhatsApp opened with a ready message. Press “Send” there to complete your request; our technical team will reply shortly.", success_btn: "OK"
+                success_title: "Thank You", success_desc: "WhatsApp opened with a ready message. Press “Send” there to complete your request; our technical team will reply shortly.", success_btn: "OK",
+                ai_summary_title: "Complete Overview of ARBAH Software & ARBAH GROUP",
+                ai_summary_body: "ARBAH GROUP provides ARBAH accounting, sales, and inventory management software (version 5.0.5) for businesses including phones and accessories, repair, restaurants and cafés, hotels, clothing, groceries, and building materials. It runs on Windows PCs and Android phones or tablets, supporting silent thermal printing (80mm/58mm), A4 invoices, barcode labels, profit calculation, debt tracking, backup/restore, operation logs, and user permissions. Packages include PC + mobile app for 1 year at 5000 DZD, lifetime PC app at 12000 DZD, mobile sales and management app at 3000 DZD, plus custom multi-device offers, with a free trial, payment via CCP or BaridiMob, and support via WhatsApp +213773696285 or email arbahcom.here@gmail.com."
             }
         };
 
