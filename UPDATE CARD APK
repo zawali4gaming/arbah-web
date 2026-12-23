@@ -2,6 +2,9 @@
   "id": "1.12.7",
   "version": "1.12.7",
   "items": [
+    {"icon": "💡", "for": "reports", "ar": "صفحة «اكتشف»: فحص ذكي لتجارتك وعبارة جديدة كل يوم", "fr": "Page « Découvrir » : examen de votre commerce et un message chaque jour", "en": "“Discover” page: a smart check of your business and a new message every day"},
+    {"icon": "🛒", "for": "reports", "ar": "اعرف السلع التي ستنفد قريباً وكم تشتري", "fr": "Sachez quels produits vont manquer et combien acheter", "en": "See which items will run out soon and how many to buy"},
+    {"icon": "📊", "for": "all", "ar": "المالية وسجل المصاريف وسجل العمليات انتقلت إلى «التقارير»", "fr": "Finance, dépenses et journal des opérations sont maintenant dans « Rapports »", "en": "Finance, expenses and the operations log are now in “Reports”"},
     {"icon": "📦", "for": "inventory", "ar": "البيع بالعلبة أسهل", "fr": "Vente par carton simplifiée", "en": "Easier selling by the box"},
     {"icon": "📷", "for": "sales", "ar": "مسح الكودبار: عدة سلع متتالية", "fr": "Scan code-barres : plusieurs articles à la suite", "en": "Barcode scan: several products in a row"},
     {"icon": "📄", "for": "sales", "ar": "مشاركة الفاتورة عبر واتساب", "fr": "Partage de la facture par WhatsApp", "en": "Share the invoice by WhatsApp"},
