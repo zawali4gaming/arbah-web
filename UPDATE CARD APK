@@ -1,0 +1,12 @@
+{
+  "id": "1.12.7",
+  "version": "1.12.7",
+  "items": [
+    {"icon": "📦", "for": "inventory", "ar": "البيع بالعلبة أسهل", "fr": "Vente par carton simplifiée", "en": "Easier selling by the box"},
+    {"icon": "📷", "for": "sales", "ar": "مسح الكودبار: عدة سلع متتالية", "fr": "Scan code-barres : plusieurs articles à la suite", "en": "Barcode scan: several products in a row"},
+    {"icon": "📄", "for": "sales", "ar": "مشاركة الفاتورة عبر واتساب", "fr": "Partage de la facture par WhatsApp", "en": "Share the invoice by WhatsApp"},
+    {"icon": "💬", "for": "customers", "ar": "تذكير الزبون بدينه عبر واتساب", "fr": "Rappel de dette au client par WhatsApp", "en": "Remind customers of their debt by WhatsApp"},
+    {"icon": "💾", "for": "admin-active", "ar": "حماية بياناتك (إرسال عبر واتساب والإيميل)", "fr": "Protection de vos données (envoi par WhatsApp et e-mail)", "en": "Protect your data (send by WhatsApp and email)"},
+    {"icon": "⚙️", "for": "all", "ar": "قائمة مرتبة أكثر، مع تغيير اللغة بضغطة", "fr": "Menu mieux organisé, langue en un clic", "en": "A tidier menu, with one-tap language change"}
+  ]
+}
