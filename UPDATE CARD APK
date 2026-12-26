@@ -1,7 +1,10 @@
 {
-  "id": "1.12.7",
-  "version": "1.12.7",
+  "id": "1.12.9",
+  "version": "1.12.9",
   "items": [
+    {"icon": "📷", "for": "inventory", "ar": "التقط صورة المنتج بالكاميرا مباشرة", "fr": "Prenez la photo du produit avec la caméra", "en": "Take the product photo with the camera"},
+    {"icon": "💈", "for": "all", "ar": "تخصص جديد: صالون حلاقة، مع قائمة خدمات بأسعارها", "fr": "Nouvelle activité : salon de coiffure, avec liste de services et prix", "en": "New business type: barber shop, with a services and prices list"},
+    {"icon": "🧴", "for": "all", "ar": "تخصص جديد: تجهيز العطور (عطر وكحول وقارورة) وينقص المخزون وحده", "fr": "Nouvelle activité : préparation de parfums (parfum, alcool, flacon), stock déduit automatiquement", "en": "New business type: perfume blending (perfume, alcohol, bottle), stock deducted automatically"},
     {"icon": "📒", "for": "customers", "ar": "سجلات الديون وكشف دين لكل زبون للمتابعة", "fr": "Registre des dettes et relevé pour chaque client", "en": "Debt records and a statement for each customer"},
     {"icon": "💡", "for": "reports", "ar": "صفحة «اكتشف»: فحص ذكي لتجارتك وعبارة جديدة كل يوم", "fr": "Page « Découvrir » : examen de votre commerce et un message chaque jour", "en": "“Discover” page: a smart check of your business and a new message every day"},
     {"icon": "🛒", "for": "reports", "ar": "اعرف السلع التي ستنفد قريباً وكم تشتري", "fr": "Sachez quels produits vont manquer et combien acheter", "en": "See which items will run out soon and how many to buy"},
