@@ -1,23 +1,17 @@
 {
-  "id": "1.12.10",
-  "version": "1.12.10",
+  "id": "1.12.11",
+  "version": "1.12.11",
   "items": [
+    {"icon": "📦", "for": "inventory", "ar": "أضف سلعك أسرع: امسح الباركود فيظهر اسم آلاف السلع، خصوصاً المواد الغذائية", "fr": "Ajoutez vos produits plus vite : scannez, des milliers de noms sont reconnus, surtout en alimentation", "en": "Add products faster: scan the barcode and thousands of names are recognised, mostly groceries"},
+    {"icon": "⚖️", "for": "sales", "ar": "بطاقة «كم الوزن؟» و«كم الطول؟» عند بيع السلع بالكلغ أو الغرام أو السنتيمتر أو اللتر", "fr": "Carte « Quel poids ? » ou « Quelle longueur ? » pour vendre au kg, gramme, cm ou litre", "en": "“What weight?” or “What length?” card when selling by kg, gram, cm or litre"},
+    {"icon": "🛒", "for": "settings", "ar": "طرق بيع إضافية في الإعدادات: شغّل ما يناسب محلك", "fr": "Modes de vente supplémentaires dans les paramètres : activez ceux qui vous conviennent", "en": "Extra sale modes in settings: turn on what suits your shop"},
+    {"icon": "🔌", "for": "all", "ar": "تخصص جديد: بيع الأدوات الكهرومنزلية", "fr": "Nouvelle activité : électroménager", "en": "New business type: home appliances"},
     {"icon": "⭐", "for": "inventory", "ar": "منتج مميز: ضع نجمة ليظهر أول قائمة البيع", "fr": "Produit favori : une étoile et il s’affiche en premier à la vente", "en": "Featured product: add a star and it shows first when selling"},
     {"icon": "📊", "for": "reports", "ar": "مبيعات كل منتج: كم بعت من كل سلعة، ولكل يوم", "fr": "Ventes par produit : quantité vendue, jour par jour", "en": "Sales by product: how many you sold, day by day"},
     {"icon": "☕", "for": "sales", "ar": "المقاهي: منيو سريع للمشروبات والحلويات، والدفع بضغطة", "fr": "Cafés : menu rapide boissons et desserts, paiement en un clic", "en": "Cafés: quick menu for drinks and sweets, one-tap payment"},
     {"icon": "🧵", "for": "all", "ar": "تخصص جديد: أقمشة، البيع بالمتر أو بالرولو", "fr": "Nouvelle activité : tissus, vente au mètre ou par rouleau", "en": "New business type: fabrics, sold by the metre or by the roll"},
     {"icon": "📷", "for": "inventory", "ar": "التقط صورة المنتج بالكاميرا مباشرة", "fr": "Prenez la photo du produit avec la caméra", "en": "Take the product photo with the camera"},
     {"icon": "💈", "for": "all", "ar": "تخصص جديد: صالون حلاقة، مع قائمة خدمات بأسعارها", "fr": "Nouvelle activité : salon de coiffure, avec liste de services et prix", "en": "New business type: barber shop, with a services and prices list"},
-    {"icon": "🧴", "for": "all", "ar": "تخصص جديد: تجهيز العطور (عطر وكحول وقارورة) وينقص المخزون وحده", "fr": "Nouvelle activité : préparation de parfums (parfum, alcool, flacon), stock déduit automatiquement", "en": "New business type: perfume blending (perfume, alcohol, bottle), stock deducted automatically"},
-    {"icon": "📒", "for": "customers", "ar": "سجلات الديون وكشف دين لكل زبون للمتابعة", "fr": "Registre des dettes et relevé pour chaque client", "en": "Debt records and a statement for each customer"},
-    {"icon": "💡", "for": "reports", "ar": "صفحة «اكتشف»: فحص ذكي لتجارتك وعبارة جديدة كل يوم", "fr": "Page « Découvrir » : examen de votre commerce et un message chaque jour", "en": "“Discover” page: a smart check of your business and a new message every day"},
-    {"icon": "🛒", "for": "reports", "ar": "اعرف السلع التي ستنفد قريباً وكم تشتري", "fr": "Sachez quels produits vont manquer et combien acheter", "en": "See which items will run out soon and how many to buy"},
-    {"icon": "📊", "for": "all", "ar": "المالية وسجل المصاريف وسجل العمليات انتقلت إلى «التقارير»", "fr": "Finance, dépenses et journal des opérations sont maintenant dans « Rapports »", "en": "Finance, expenses and the operations log are now in “Reports”"},
-    {"icon": "📦", "for": "inventory", "ar": "البيع بالعلبة أسهل", "fr": "Vente par carton simplifiée", "en": "Easier selling by the box"},
-    {"icon": "📷", "for": "sales", "ar": "مسح الكودبار: عدة سلع متتالية", "fr": "Scan code-barres : plusieurs articles à la suite", "en": "Barcode scan: several products in a row"},
-    {"icon": "📄", "for": "sales", "ar": "مشاركة الفاتورة عبر واتساب", "fr": "Partage de la facture par WhatsApp", "en": "Share the invoice by WhatsApp"},
-    {"icon": "💬", "for": "customers", "ar": "تذكير الزبون بدينه عبر واتساب", "fr": "Rappel de dette au client par WhatsApp", "en": "Remind customers of their debt by WhatsApp"},
-    {"icon": "💾", "for": "admin-active", "ar": "حماية بياناتك (إرسال عبر واتساب والإيميل)", "fr": "Protection de vos données (envoi par WhatsApp et e-mail)", "en": "Protect your data (send by WhatsApp and email)"},
-    {"icon": "⚙️", "for": "all", "ar": "قائمة مرتبة أكثر، مع تغيير اللغة بضغطة", "fr": "Menu mieux organisé, langue en un clic", "en": "A tidier menu, with one-tap language change"}
+    {"icon": "🧴", "for": "all", "ar": "تخصص جديد: تجهيز العطور (عطر وكحول وقارورة) وينقص المخزون وحده", "fr": "Nouvelle activité : préparation de parfums (parfum, alcool, flacon), stock déduit automatiquement", "en": "New business type: perfume blending (perfume, alcohol, bottle), stock deducted automatically"}
   ]
 }
