@@ -1,6 +1,6 @@
 {
-  "id": "1.12.11",
-  "version": "1.12.11",
+  "id": "1.12.13",
+  "version": "1.12.13",
   "items": [
     {"icon": "📦", "for": "inventory", "ar": "أضف سلعك أسرع: امسح الباركود فيظهر اسم آلاف السلع، خصوصاً المواد الغذائية", "fr": "Ajoutez vos produits plus vite : scannez, des milliers de noms sont reconnus, surtout en alimentation", "en": "Add products faster: scan the barcode and thousands of names are recognised, mostly groceries"},
     {"icon": "⚖️", "for": "sales", "ar": "بطاقة «كم الوزن؟» و«كم الطول؟» عند بيع السلع بالكلغ أو الغرام أو السنتيمتر أو اللتر", "fr": "Carte « Quel poids ? » ou « Quelle longueur ? » pour vendre au kg, gramme, cm ou litre", "en": "“What weight?” or “What length?” card when selling by kg, gram, cm or litre"},
