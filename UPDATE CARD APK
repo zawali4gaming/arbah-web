@@ -2,16 +2,15 @@
   "id": "1.12.13",
   "version": "1.12.13",
   "items": [
+    {"icon": "🏷️", "for": "sales", "ar": "زر «منتج غير مسجل»: بع أي سلعة بالاسم والسعر فقط", "fr": "Bouton « Article non enregistré » : vendez avec juste un nom et un prix", "en": "“Unlisted item” button: sell anything with just a name and a price"},
     {"icon": "📦", "for": "inventory", "ar": "أضف سلعك أسرع: امسح الباركود فيظهر اسم آلاف السلع، خصوصاً المواد الغذائية", "fr": "Ajoutez vos produits plus vite : scannez, des milliers de noms sont reconnus, surtout en alimentation", "en": "Add products faster: scan the barcode and thousands of names are recognised, mostly groceries"},
+    {"icon": "⚡", "for": "sales", "ar": "حفظ البيع صار أسرع", "fr": "L’enregistrement des ventes est plus rapide", "en": "Saving a sale is now faster"},
     {"icon": "⚖️", "for": "sales", "ar": "بطاقة «كم الوزن؟» و«كم الطول؟» عند بيع السلع بالكلغ أو الغرام أو السنتيمتر أو اللتر", "fr": "Carte « Quel poids ? » ou « Quelle longueur ? » pour vendre au kg, gramme, cm ou litre", "en": "“What weight?” or “What length?” card when selling by kg, gram, cm or litre"},
     {"icon": "🛒", "for": "settings", "ar": "طرق بيع إضافية في الإعدادات: شغّل ما يناسب محلك", "fr": "Modes de vente supplémentaires dans les paramètres : activez ceux qui vous conviennent", "en": "Extra sale modes in settings: turn on what suits your shop"},
-    {"icon": "🔌", "for": "all", "ar": "تخصص جديد: بيع الأدوات الكهرومنزلية", "fr": "Nouvelle activité : électroménager", "en": "New business type: home appliances"},
+    {"icon": "🏪", "for": "all", "ar": "تخصصات جديدة: أقمشة، صالون حلاقة، تجهيز العطور، أدوات كهرومنزلية", "fr": "Nouvelles activités : tissus, salon de coiffure, parfums, électroménager", "en": "New business types: fabrics, barber shop, perfume blending, home appliances"},
     {"icon": "⭐", "for": "inventory", "ar": "منتج مميز: ضع نجمة ليظهر أول قائمة البيع", "fr": "Produit favori : une étoile et il s’affiche en premier à la vente", "en": "Featured product: add a star and it shows first when selling"},
     {"icon": "📊", "for": "reports", "ar": "مبيعات كل منتج: كم بعت من كل سلعة، ولكل يوم", "fr": "Ventes par produit : quantité vendue, jour par jour", "en": "Sales by product: how many you sold, day by day"},
     {"icon": "☕", "for": "sales", "ar": "المقاهي: منيو سريع للمشروبات والحلويات، والدفع بضغطة", "fr": "Cafés : menu rapide boissons et desserts, paiement en un clic", "en": "Cafés: quick menu for drinks and sweets, one-tap payment"},
-    {"icon": "🧵", "for": "all", "ar": "تخصص جديد: أقمشة، البيع بالمتر أو بالرولو", "fr": "Nouvelle activité : tissus, vente au mètre ou par rouleau", "en": "New business type: fabrics, sold by the metre or by the roll"},
-    {"icon": "📷", "for": "inventory", "ar": "التقط صورة المنتج بالكاميرا مباشرة", "fr": "Prenez la photo du produit avec la caméra", "en": "Take the product photo with the camera"},
-    {"icon": "💈", "for": "all", "ar": "تخصص جديد: صالون حلاقة، مع قائمة خدمات بأسعارها", "fr": "Nouvelle activité : salon de coiffure, avec liste de services et prix", "en": "New business type: barber shop, with a services and prices list"},
-    {"icon": "🧴", "for": "all", "ar": "تخصص جديد: تجهيز العطور (عطر وكحول وقارورة) وينقص المخزون وحده", "fr": "Nouvelle activité : préparation de parfums (parfum, alcool, flacon), stock déduit automatiquement", "en": "New business type: perfume blending (perfume, alcohol, bottle), stock deducted automatically"}
+    {"icon": "📷", "for": "inventory", "ar": "التقط صورة المنتج بالكاميرا مباشرة", "fr": "Prenez la photo du produit avec la caméra", "en": "Take the product photo with the camera"}
   ]
 }
