@@ -1,6 +1,6 @@
 {
-  "id": "1.12.13",
-  "version": "1.12.13",
+  "id": "1.12.14",
+  "version": "1.12.14",
   "items": [
     {"icon": "🏷️", "for": "sales", "ar": "زر «منتج غير مسجل»: بع أي سلعة بالاسم والسعر فقط", "fr": "Bouton « Article non enregistré » : vendez avec juste un nom et un prix", "en": "“Unlisted item” button: sell anything with just a name and a price"},
     {"icon": "📦", "for": "inventory", "ar": "أضف سلعك أسرع: امسح الباركود فيظهر اسم آلاف السلع، خصوصاً المواد الغذائية", "fr": "Ajoutez vos produits plus vite : scannez, des milliers de noms sont reconnus, surtout en alimentation", "en": "Add products faster: scan the barcode and thousands of names are recognised, mostly groceries"},
