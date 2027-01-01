@@ -1482,5 +1482,43 @@
         try { const s = localStorage.getItem('arbah_lang'); if (s && translations[s]) initialLang = s; } catch (e) {}
         setLanguage(initialLang);
     </script>
+<!-- نشرات ARBAH: يسجّل رقم النشرة عند مسح رمز QR، ويضيفه إلى رسالة واتساب -->
+<script>
+(function () {
+  var SCAN_URL = 'https://script.google.com/macros/s/AKfycbz1PfJeADpG7THPs7f6CMAEv04S-sPFG_y485HSautVhReill5k3jMpfNS0lNKVj_L-/exec';
+  var num = (new URLSearchParams(location.search).get('m') || '').trim();
+  if (!/^\d{1,4}$/.test(num)) return;
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  // تحديث الصفحة خلال نصف ساعة لا يُحسب مسحاً جديداً
+  var key = 'arbah_flyer_' + num, last = Number(get(key)) || 0, age = Date.now() - last;
+  if (/^https:/.test(SCAN_URL) && !(last && age >= 0 && age < 1800000)) {
+    var ua = navigator.userAgent;
+    var body = JSON.stringify({ m: num, d: /Android/i.test(ua) ? 'a' : /iPhone|iPad/i.test(ua) ? 'i' : 'p', n: last ? 0 : 1 });
+    fetch(SCAN_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: body })
+      .then(function () { set(key, String(Date.now())); }).catch(function () {});
+  }
+
+  // رقم النشرة داخل رسالة واتساب، فتعرف المحل الذي راسلك
+  function tag(href) {
+    var url = new URL(href, location.href);
+    if (url.hostname !== 'wa.me') return href;
+    var text = url.searchParams.get('text') || 'السلام عليكم، أريد معلومات عن برنامج ARBAH POS';
+    if (text.indexOf('رقم النشرة') < 0) text += '\nرقم النشرة: ' + num;
+    return url.origin + url.pathname + '?text=' + encodeURIComponent(text);
+  }
+  var open = window.open;
+  window.open = function (href) {
+    var args = [].slice.call(arguments);
+    try { if (href) args[0] = tag(String(href)); } catch (e) {}
+    return open.apply(window, args);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    if (a) try { a.href = tag(a.href); } catch (e2) {}
+  }, true);
+})();
+</script>
 </body>
 </html>
