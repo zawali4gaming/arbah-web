@@ -1520,5 +1520,20 @@
   }, true);
 })();
 </script>
+<!-- نشرات ARBAH: رابط Google Play يحمل رقم نشرة المحل الذي مُسح رمزه (يُحفظ 30 يوماً في جهاز الزائر) -->
+<script>
+(function () {
+  var KEY = 'arbah_flyer_last', num = (new URLSearchParams(location.search).get('m') || '').trim(), saved = null;
+  try {
+    if (/^\d{1,4}$/.test(num)) localStorage.setItem(KEY, num + '|' + Date.now());
+    saved = (localStorage.getItem(KEY) || '').split('|');
+  } catch (e) { saved = [num, Date.now()]; }
+  if (!/^\d{1,4}$/.test(saved[0]) || Date.now() - Number(saved[1]) > 2592000000) return;
+  var ref = '&referrer=' + encodeURIComponent('arbah_flyer=' + saved[0] + '&utm_source=flyer&utm_medium=qr&utm_campaign=' + saved[0]);
+  document.querySelectorAll('a[href*="play.google.com/store/apps/details?id=com.arbah.app"]').forEach(function (a) {
+    if (a.href.indexOf('referrer=') < 0) a.href += ref;
+  });
+})();
+</script>
 </body>
 </html>
